@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Молчаливый разговор — Проза</title>
+    <meta name="description" content="Рассказ-зарисовка «Молчаливый разговор» о мальчике Лёше, книге «Легенды Хакасии» и госте из тайги.">
+    <meta property="og:title" content="Молчаливый разговор — Проза">
+    <meta property="og:description" content="Рассказ-зарисовка «Молчаливый разговор» о мальчике Лёше, книге «Легенды Хакасии» и госте из тайги.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <style>
+        *,
+        *::before,
+        *::after {
+            padding: 0;
+            margin: 0;
+            border: 0;
+            box-sizing: border-box;
+        }
+
+        :focus,
+        :active,
+        a:focus,
+        a:active {
+            outline: none;
+        }
+
+        nav,
+        footer,
+        header,
+        aside {
+            display: block;
+        }
+
+        html,
+        body {
+            min-height: 100%;
+            width: 100%;
+            font-size: 14px;
+            line-height: 1;
+            -ms-text-size-adjust: 100%;
+            -moz-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        input,
+        button,
+        textarea {
+            font-family: inherit;
+        }
+
+        input::-ms-clear {
+            display: none;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        button::-moz-focus-inner {
+            padding: 0;
+            border: 0;
+        }
+
+        a,
+        a:visited,
+        a:hover {
+            text-decoration: none;
+            color: black;
+        }
+
+        ul li {
+            list-style: none;
+            text-transform: lowercase;
+        }
+
+        img {
+            vertical-align: top;
+            max-width: 100%;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-size: inherit;
+            font-weight: 400;
+            padding: 15px;
+        }
+
+        .h1 { font-size: 30px; }
+        .h2 { font-size: 23px; }
+        h3 { font-size: 20px; }
+        h4 { font-size: 18px; }
+
+        .stories__box > a,
+        button,
+        p {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-style: italic;
+            font-weight: 700;
+        }
+
+        body {
+            background: #C0C3C4;
+            font-family: sans-serif;
+            font-style: italic;
+            overflow-x: hidden;
+            will-change: background-position;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #2b2623 url('Btfrfr.jpeg') center / cover no-repeat;
+            padding: 3vw 0 5vw;
+            margin: 9px 5px 16px;
+        }
+
+        header nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        header nav a {
+            font-weight: 800;
+            font-size: 2.6rem;
+            padding: 0 2.5rem;
+            color: #111111;
+            -webkit-text-stroke: 2px #d4af37;
+            paint-order: stroke fill;
+            text-shadow:
+                0 0 6px rgba(243, 217, 125, 0.55),
+                0 1px 3px rgba(139, 101, 8, 0.45);
+            transition: transform 0.25s ease, text-shadow 0.25s ease, -webkit-text-stroke-color 0.25s ease;
+        }
+
+        header nav a:hover {
+            -webkit-text-stroke-color: #f3d97d;
+            text-shadow:
+                0 0 11px rgba(243, 217, 125, 0.8),
+                0 2px 5px rgba(139, 101, 8, 0.6);
+            transform: translateY(-2px);
+        }
+
+        main {
+            display: flex;
+            gap: 25px;
+            padding: 0 15px;
+        }
+
+        .aside,
+        .main {
+            position: relative;
+            background: #dcdad6 url('fonasidmain.png') no-repeat center top / cover;
+            padding: 0 0 150px;
+        }
+
+        .aside {
+            z-index: 15;
+            flex: 0 0 275px;
+            max-width: 100%;
+            padding-bottom: 24px;
+        }
+
+        .logotype {
+            margin: 10px 5px 20px;
+        }
+
+        .logotype img {
+            width: 80px;
+            border: solid 1px black;
+            border-radius: 20px;
+        }
+
+        .logotype img:last-child {
+            margin-left: 5px;
+        }
+
+        .navigation ul li {
+            font-size: 1.2rem;
+            text-transform: none;
+            margin: 10px 20px 25px 20px;
+            padding: 7px;
+            text-align: center;
+            border: solid 1px black;
+            border-radius: 15px;
+            background: rgba(148, 151, 153, 0.4);
+            background: linear-gradient(90deg, rgba(250, 250, 250, 0) 0%, rgba(148, 151, 153, 0.8) 100%);
+        }
+
+        .navigation ul li a {
+            display: block;
+        }
+
+        .stories {
+            position: relative;
+            z-index: 20;
+            display: grid;
+            grid-template-columns: 1fr;
+            align-items: stretch;
+            width: 210px;
+            min-height: 270px;
+            margin: 18px 0 42px 30px;
+            perspective: 1100px;
+        }
+
+        .stories__box {
+            --tx: 0%;
+            --ty: 0px;
+            grid-area: 1 / 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            width: 100%;
+            min-height: 270px;
+            height: 100%;
+            padding: 10px;
+            background: #f4f1ec url('IMG_20261019_210859.jpg') center / cover;
+            border: solid 1px black;
+            border-radius: 7px;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+            transform-style: preserve-3d;
+            transform-origin: center center;
+            transform: translate(var(--tx), var(--ty)) rotateY(24deg);
+            transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: transform;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .stories__img {
+            width: 100%;
+            min-height: 120px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 4px;
+        }
+
+        .stories__img a {
+            display: block;
+            width: 100%;
+        }
+
+        .stories__img img {
+            display: block;
+            width: auto;
+            max-width: 100%;
+            height: auto;
+            max-height: 210px;
+            object-fit: contain;
+            margin: 0 auto;
+            border-radius: 4px;
+        }
+
+        .stories__box h4 {
+            padding: 4px 6px;
+            font-size: 16px;
+            line-height: 1.2;
+        }
+
+        .stories__box p {
+            font-size: 13px;
+            line-height: 1.25;
+        }
+
+        .stories__box > a {
+            display: inline-block;
+            padding: 7px 14px;
+            margin: 4px 0 2px;
+            background: #c7c9cb;
+            background: linear-gradient(90deg, rgba(250, 250, 250, 0.35) 0%, rgba(148, 151, 153, 0.9) 100%);
+            border-radius: 10px;
+            font-size: 15px;
+            transition: background 0.25s ease, transform 0.2s ease;
+        }
+
+        .stories__box > a:hover {
+            background: #b7a8fa;
+            background: linear-gradient(90deg, rgba(220, 210, 255, 0.55) 0%, rgba(183, 168, 250, 0.95) 100%);
+            transform: scale(1.04);
+        }
+
+        .stories .stories__box:nth-of-type(1) {
+            --tx: -16%;
+            --ty: 22px;
+            z-index: 3;
+        }
+
+        .stories .stories__box:nth-of-type(2) {
+            --tx: 10%;
+            --ty: 11px;
+            z-index: 4;
+        }
+
+        .stories .stories__box:nth-of-type(3) {
+            --tx: 36%;
+            --ty: 0px;
+            z-index: 5;
+        }
+
+        @keyframes card {
+            0% {
+                transform: translate(var(--tx), var(--ty)) translateZ(0px) rotateY(24deg) rotateZ(0deg) scale(1);
+            }
+            35% {
+                transform: translate(calc(var(--tx) + 38%), calc(var(--ty) - 16px)) translateZ(48px) rotateY(10deg) rotateZ(-1.5deg) scale(1.07);
+            }
+            72% {
+                transform: translate(76%, -16px) translateZ(85px) rotateY(-2deg) rotateZ(0.6deg) scale(1.17);
+            }
+            100% {
+                transform: translate(68%, -14px) translateZ(75px) rotateY(0deg) rotateZ(0deg) scale(1.15);
+                box-shadow: 0 26px 52px rgba(0, 0, 0, 0.38);
+            }
+        }
+
+        @keyframes card2 {
+            0% {
+                transform: translate(var(--tx), var(--ty)) translateZ(0px) rotateY(24deg) rotateZ(0deg) scale(1);
+            }
+            35% {
+                transform: translate(calc(var(--tx) + 28%), calc(var(--ty) - 16px)) translateZ(48px) rotateY(10deg) rotateZ(-1.5deg) scale(1.07);
+            }
+            72% {
+                transform: translate(84%, -16px) translateZ(85px) rotateY(-2deg) rotateZ(0.6deg) scale(1.17);
+            }
+            100% {
+                transform: translate(76%, -14px) translateZ(75px) rotateY(0deg) rotateZ(0deg) scale(1.15);
+                box-shadow: 0 26px 52px rgba(0, 0, 0, 0.38);
+            }
+        }
+
+        .stories .stories__box:hover {
+            animation: card 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            z-index: 25;
+        }
+
+        .stories .stories__box:nth-of-type(3):hover {
+            animation: card2 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            z-index: 25;
+        }
+
+        .stories .stories__box.cl {
+            animation: none;
+            transform: translate(68%, -14px) translateZ(75px) rotateY(0deg) scale(1.15);
+            box-shadow: 0 26px 52px rgba(0, 0, 0, 0.38);
+            z-index: 30;
+        }
+
+        .stories .stories__box:nth-of-type(3).cl {
+            transform: translate(76%, -14px) translateZ(75px) rotateY(0deg) scale(1.15);
+        }
+
+        @keyframes lazyShimmer {
+            0% { background-position: -220% 0; }
+            100% { background-position: 220% 0; }
+        }
+
+        .lazy-img-skeleton {
+            background: linear-gradient(90deg, rgba(208, 200, 186, 0.55) 20%, rgba(246, 231, 180, 0.85) 50%, rgba(208, 200, 186, 0.55) 80%);
+            background-size: 220% 100%;
+            animation: lazyShimmer 1.25s infinite linear;
+        }
+
+        .lazy-img-skeleton.is-img-ready {
+            background: transparent;
+            animation: none;
+        }
+
+        img[data-lazy] {
+            opacity: 0;
+            transform: scale(0.86) translateY(14px);
+            filter: blur(8px) saturate(0.7);
+            transition:
+                opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+                filter 0.85s ease;
+        }
+
+        img[data-lazy].is-img-loaded {
+            opacity: 1;
+            transform: scale(1) translateY(0);
+            filter: blur(0) saturate(1);
+        }
+
+        .main {
+            z-index: 1;
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            align-items: stretch;
+            gap: 20px;
+            padding: 20px 24px 150px;
+            perspective: 900px;
+        }
+
+        .tekstWrap {
+            position: relative;
+            z-index: 3;
+            flex: 1 1 auto;
+            min-width: 0;
+        }
+
+        .tekstWrap .h1,
+        .tekstWrap .h2 {
+            text-align: center;
+        }
+
+        .textProza {
+            padding: 15px 10px 25px;
+        }
+
+        .textProza p {
+            font-size: 1.55rem;
+            line-height: 1.55;
+            font-style: oblique;
+            font-weight: 400;
+            text-indent: 2rem;
+            margin-bottom: 1.25rem;
+            color: #161412;
+        }
+
+        .snoska {
+            display: inline-block;
+            padding: 0 2px 0.12rem;
+            border-bottom: solid 1px #8b6508;
+            background: rgba(243, 217, 125, 0.22);
+            border-radius: 3px;
+            cursor: pointer;
+            transition: background 0.25s ease, border-color 0.25s ease;
+        }
+
+        .snoska:hover,
+        .snoska.aktivna {
+            background: rgba(243, 217, 125, 0.55);
+            border-bottom-color: #4f3802;
+        }
+
+        .snoskiKolonka {
+            position: relative;
+            z-index: 20;
+            flex: 0 0 22vw;
+            min-width: 210px;
+            max-width: 290px;
+            perspective: 800px;
+        }
+
+        .zapisItog {
+            position: absolute;
+            right: 0;
+            left: 0;
+            padding: 8px 14px;
+            background: #fff8e7;
+            background: linear-gradient(90deg, #cbb179 0%, #f1e1ba 30%, #fff9ea 100%);
+            border: 1px solid #8b6508;
+            border-radius: 14px 8px 8px 14px;
+            transform-origin: left center;
+            transform: rotateY(-34deg) translateZ(-24px) rotateZ(1.2deg);
+            box-shadow: inset 8px 0 12px rgba(40, 24, 5, 0.26), -4px 8px 14px rgba(0, 0, 0, 0.24);
+            z-index: 25;
+            max-height: 44px;
+            font-size: 1rem;
+            line-height: 1.35;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.6s ease, font-size 0.5s ease, max-height 0.6s ease, box-shadow 0.4s ease;
+        }
+
+        .zapisItog p {
+            font-size: inherit;
+            line-height: 1.35;
+            color: #1a1610;
+            overflow-wrap: break-word;
+        }
+
+        .zapisItog.razvernut {
+            left: -40px;
+            max-height: 900px;
+            transform: rotateY(0deg) translateZ(0) rotateZ(0deg);
+            font-size: 1.25rem;
+            overflow: visible;
+            box-shadow: 0 14px 28px rgba(0, 0, 0, 0.32);
+            z-index: 40;
+        }
+
+        .buttonToggle {
+            display: block;
+            font-size: 1.05rem;
+            padding: 4px 12px;
+            border-radius: 8px;
+            background: #f0f0f0;
+            background: linear-gradient(90deg, rgba(240, 240, 240, 0.07) 0%, rgba(83, 94, 140, 0.77) 100%);
+            margin: 14px 0 0 auto;
+        }
+
+        .snoskaPopupBackdrop {
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            background: rgba(0, 0, 0, 0.45);
+        }
+
+        .snoskaPopupBackdrop[hidden] {
+            display: none;
+        }
+
+        .snoskaPopup {
+            width: 100%;
+            max-width: 360px;
+            padding: 16px 18px;
+            background: #fff9ea;
+            background: linear-gradient(135deg, #fff9ea 0%, #f1e1ba 75%, #cbb179 100%);
+            border: 1px solid #8b6508;
+            border-radius: 10px;
+            box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4);
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-style: italic;
+            font-weight: 700;
+            font-size: 1.3rem;
+            line-height: 1.35;
+            color: #111;
+            overflow-wrap: break-word;
+        }
+
+        footer {
+            background: black;
+            color: #fff;
+        }
+
+        footer p {
+            padding: 15px;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 720px) {
+            main {
+                flex-direction: column;
+                margin: 0;
+            }
+            .aside {
+                flex: none;
+                width: 100%;
+                order: 3;
+            }
+            .main {
+                order: 1;
+            }
+            footer {
+                order: 4;
+            }
+            .aside ul {
+                margin-bottom: 0;
+            }
+            .stories {
+                margin: 18px auto 42px;
+            }
+            .stories .stories__box:nth-of-type(1) {
+                --tx: -12%;
+                --ty: 20px;
+            }
+            .stories .stories__box:nth-of-type(2) {
+                --tx: 0%;
+                --ty: 10px;
+            }
+            .stories .stories__box:nth-of-type(3) {
+                --tx: 12%;
+                --ty: 0px;
+            }
+            @keyframes card {
+                0% {
+                    transform: translate(var(--tx), var(--ty)) translateZ(0px) rotateY(24deg) scale(1);
+                }
+                55% {
+                    transform: translate(0%, -18px) translateZ(55px) rotateY(4deg) scale(1.13);
+                }
+                100% {
+                    transform: translate(0%, -12px) translateZ(50px) rotateY(0deg) scale(1.1);
+                    box-shadow: 0 24px 46px rgba(0, 0, 0, 0.36);
+                }
+            }
+            @keyframes card2 {
+                0% {
+                    transform: translate(var(--tx), var(--ty)) translateZ(0px) rotateY(24deg) scale(1);
+                }
+                55% {
+                    transform: translate(0%, -18px) translateZ(55px) rotateY(4deg) scale(1.13);
+                }
+                100% {
+                    transform: translate(0%, -12px) translateZ(50px) rotateY(0deg) scale(1.1);
+                    box-shadow: 0 24px 46px rgba(0, 0, 0, 0.36);
+                }
+            }
+            .stories .stories__box.cl,
+            .stories .stories__box:nth-of-type(3).cl {
+                transform: translate(0%, -12px) translateZ(50px) rotateY(0deg) scale(1.1);
+            }
+        }
+
+        @media (max-width: 540px) {
+            header nav a {
+                font-size: 1.5rem;
+                padding: 0 14px;
+                margin-left: 10px;
+                -webkit-text-stroke: 1.4px #d4af37;
+            }
+            .main {
+                display: block;
+                padding: 15px 14px 100px;
+            }
+            .snoskiKolonka {
+                display: none;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .stories,
+            .stories__box,
+            .stories__h2 {
+                display: none;
+            }
+        }
+
+        .zapisMeta {
+            text-align: center;
+            font-size: 1.15rem;
+            color: #4a453e;
+            padding: 0 15px 12px;
+        }
+
+        .zapisPodzagolovok {
+            text-align: center;
+            font-size: 1.35rem;
+            font-style: italic;
+            font-weight: 700;
+            color: #2b2623;
+            margin-bottom: 18px;
+            text-indent: 0 !important;
+        }
+
+        .prozaMedia {
+            margin: 0 auto 24px;
+            text-align: center;
+        }
+
+        .prozaMedia img {
+            display: inline-block;
+            max-width: 100%;
+            max-height: 460px;
+            width: auto;
+            height: auto;
+            border: solid 1px #161412;
+            border-radius: 6px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+        }
+
+        .textProza a {
+            color: #4f3802;
+            text-decoration: underline;
+            border-bottom: 1px solid #8b6508;
+        }
+
+        .textProza a:hover {
+            color: #161412;
+            background: rgba(243, 217, 125, 0.35);
+        }
+
+        .primechaniyaProza {
+            margin-top: 24px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(22, 20, 18, 0.25);
+        }
+
+        .primechaniyaProza p {
+            text-indent: 0;
+            font-size: 1.25rem;
+            margin-bottom: 0.65rem;
+        }
+
+        .kategoriaLink {
+            margin-top: 20px;
+            text-indent: 0 !important;
+            font-weight: 700 !important;
+        }
+    </style>
+<script src="/_aistudio-iframe.js?v=b4dec409"></script></head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="proza.html">Вернуться</a>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="aside">
+            <div class="logotype">
+                <img src="images__9__edit_19616661351173-removebg-preview.png" alt="" loading="lazy" decoding="async">
+                <img src="vidma_recorder_04042025_123656_edit_303575884367738.png" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="navigation">
+                <nav>
+                    <ul>
+                        <li><a href="proza.html#zarisovki">Все рассказы</a></li>
+                        <li><a href="bogi-ili-zhemchuzhina.html">Роман «Боги или Жемчужина»</a></li>
+                        <li><a href="blog.html">Блог</a></li>
+                        <li><a href="https://github.com/Iyl-ChessGo" target="_blank" rel="noopener noreferrer">Мои PWA</a></li>
+                        <li><a href="kontakty.html">Сообщить об ошибке</a></li>
+                    </ul>
+                </nav>
+                <h2 class="stories__h2">Рассказы:</h2>
+                <div class="stories">
+                    <div class="stories__box">
+                        <div class="stories__img lazy-img-skeleton">
+                            <a href="proza-molchalivyi-razgovor.html"><img data-lazy="Screenshot_20261016_181803_com.gspace.android_edit_20350918168769.jpg" alt="" loading="lazy" decoding="async"></a>
+                        </div>
+                        <h4>Разговор</h4>
+                        <p>Рассказ-зарисовка</p>
+                        <a href="proza-molchalivyi-razgovor.html">Прочитать</a>
+                    </div>
+
+                    <div class="stories__box">
+                        <div class="stories__img lazy-img-skeleton">
+                            <a href="proza-svaboda.html"><img data-lazy="Screenshot_20260109_224035.jpg" alt="" loading="lazy" decoding="async"></a>
+                        </div>
+                        <h4>Свобода</h4>
+                        <p>Рассказ-зарисовка</p>
+                        <a href="proza-svaboda.html">Прочитать</a>
+                    </div>
+
+                    <div class="stories__box">
+                        <div class="stories__img lazy-img-skeleton">
+                            <a href="proza-uchitel-moi-voron.html"><img data-lazy="Screenshot_20261016_181925_com.gspace.android_edit_20290392418257.jpg" alt="" loading="lazy" decoding="async"></a>
+                        </div>
+                        <h4>Учитель мой — ворон</h4>
+                        <p>Рассказ-зарисовка</p>
+                        <a href="proza-uchitel-moi-voron.html">Прочитать</a>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <div class="main">
+            <div class="tekstWrap">
+                <h2 class="h1">Проза</h2>
+                <h1 class="h2">Молчаливый разговор</h1>
+                <p class="zapisMeta">3 августа 2025 · Рассказы-зарисовки</p>
+                <div class="textProza">
+                                    <figure class="prozaMedia"><img src="https://reading166.wordpress.com/wp-content/uploads/2025/08/generated_image_4dbe8279705d11f082a2fa13a7afe8f5_edit_155731886570507-1.jpg?w=952" alt="Молчаливый разговор" loading="lazy" decoding="async"></figure>
+                                    <p><em>Слабая, приятная прохлада под гнётом утреннего солнца прижималась и стелилась по земле. Похожие на змей ветви дерева устало опирались на горячую крышу дома. Тёплый ветер ласково, не в такт нужного перелистывал свежие страницы. Раскрытая, новая книга, облокотившись, твёрдо стояла на столе. На её обложке красовалось название— “Легенды Хакасии”. Читая её, Лёша ел печенье, которое лежало на глянцевой поверхности стола, напоминавшее водную гладь. Текст повествовал о легенде…</em></p>
+                                    <p><em>Горы и <span class="snoska" data-text="Труднопроходимый хвойный лес северных и сибирских пространств.">тайга</span>. Колючие вершины возвышались над войлочно-малахитовом одеянии Хакасии. Шапки деревьев довольно сильно раскачивались под дуновением свободного, быстрого великого ветра.</em></p>
+                                    <p><em>Шорох, исходящий от множества листочков, которые перебирал леший, перебивался рыком Медведя-великана разорившего кров. На матовой, покрытой золотом тайги земле, были многочисленные следы…</em></p>
+                                    <p><em>Слегка приминая траву, шёл в это время великий Алып-охотник во владение лешего. Тень, исходящая от железных туч, которыми было усеяно небо, и свет сменяли друг друга. Горная местность заливалась то жёлтым, тёплым солнечным светом, то холодным подолом густих и тёмных облаков.</em></p>
+                                    <p><em>Длинные, имеющие насыщенный, красивый цвет, иглы деревьев будто утопали концами в тёмных облаках. Монотонные, часто ритмичные звуки жизни были прерваны— в тот миг сошлись Богатырь-охотник и Медведь-великан в бою.</em></p>
+                                    <p><em>После долгой борьбы, которая длилась три дня и три ночи, раненый медведь убежал, но вскоре умер, а кровь его превратилась в реку. С тех пор реку ту так и называют— “<span class="snoska" data-text="Река в Южной Сибири, левый приток Енисея; её название традиционно связывают с хакасским образом «медвежья кровь».">Абакан</span>”, ведь переводится название её, как— “медвежья кровь”…</em></p>
+                                    <p><em>Дочитав легенду, Лёша откинулся назад.</em></p>
+                                    <p><em>– Увидеть бы в живую… – подумал он и устало закрыл глаза. Жара, давившвая тогда, лаского убаюкивала его наводя лёгкую дремоту. Лешин полусон, к сожалению для него, оборвался достаточно быстро, не дав нужный отдых. Через какое-то время открыв глаза, мальчик увидел высокого сильного человека, сидящего рядом за столом и одетого в народную одежду.</em></p>
+                                    <p><em>Быстро сев получше, Лёша, открыв рот, вопросительно взглянул на своего гостя— тот кивнул и молча спросил движением головы. В ответ он получил тоже самое одобрение. Хозяин медленно полусогнутой рукой предложил угощение стоящие на столе. Собеседник благодарно качнулся и принял предложение. Гость являлся человеком статным, что и выражалось в его движених. Они были быстры и лаконичны. Карие молчаливые глаза гостя выражали рядостное спокойствие. Оно было для Лёши явным атребутом охотника. Разговор продолжался…</em></p>
+                                    <p><em>Лёша лёгким движением тела хотел было спросить нечто про медведя, как тут раздался звериный рык— тогда Лёша проснулся и взглянул на стол. За ним уже не сидел тот человек только печенья стало меньше…</em></p>
+                                    <p class="kategoriaLink"><strong><em><a href="proza.html#zarisovki">Рассказы-зарисовки</a></em></strong></p>
+                                </div>
+            </div>
+            <div class="snoskiKolonka" aria-label="Словарь терминов"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Оригинал</p>
+    </footer>
+
+    <script>
+        "use strict";
+
+        (function zapuskKartochek() {
+            var blokRasskazov = document.querySelector(".stories");
+            if (!blokRasskazov) return;
+
+            var vseKartochki = Array.prototype.slice.call(blokRasskazov.querySelectorAll(".stories__box"));
+
+            blokRasskazov.addEventListener("click", function (sobytie) {
+                var kartochka = sobytie.target.closest(".stories__box");
+                if (!kartochka) return;
+
+                var nazhataSsylka = sobytie.target.closest("a");
+                var uzheOtkryta = kartochka.classList.contains("cl");
+
+                if (nazhataSsylka && !kartochka.classList.contains("yes")) {
+                    sobytie.preventDefault();
+                } else if (!nazhataSsylka && uzheOtkryta) {
+                    kartochka.classList.remove("cl", "yes");
+                    return;
+                }
+
+                for (var i = 0; i < vseKartochki.length; i++) {
+                    if (vseKartochki[i] !== kartochka) {
+                        vseKartochki[i].classList.remove("cl", "yes");
+                    }
+                }
+
+                kartochka.classList.add("yes", "cl");
+            });
+
+            document.addEventListener("click", function (sobytie) {
+                if (!sobytie.target.closest(".stories")) {
+                    for (var i = 0; i < vseKartochki.length; i++) {
+                        vseKartochki[i].classList.remove("cl", "yes");
+                    }
+                }
+            });
+        })();
+
+        (function plavnayaZagruzkaKartinok() {
+            var kartinki = document.querySelectorAll("img[data-lazy]");
+
+            function zagruzitKartinku(kartinka) {
+                var adres = kartinka.getAttribute("data-lazy");
+                if (!adres || kartinka.getAttribute("data-loaded")) return;
+                kartinka.setAttribute("data-loaded", "1");
+
+                var gotovo = false;
+                function zavershit() {
+                    if (gotovo) return;
+                    gotovo = true;
+                    kartinka.classList.add("is-img-loaded");
+                    var ramka = kartinka.closest(".lazy-img-skeleton");
+                    if (ramka) ramka.classList.add("is-img-ready");
+                }
+
+                kartinka.addEventListener("load", zavershit, { once: true });
+                kartinka.addEventListener("error", zavershit, { once: true });
+                kartinka.src = adres;
+
+                if (kartinka.complete) {
+                    zavershit();
+                }
+            }
+
+            if ("IntersectionObserver" in window) {
+                var nablyudatel = new IntersectionObserver(function (zapisi, observer) {
+                    for (var i = 0; i < zapisi.length; i++) {
+                        if (!zapisi[i].isIntersecting) continue;
+                        zagruzitKartinku(zapisi[i].target);
+                        observer.unobserve(zapisi[i].target);
+                    }
+                }, { rootMargin: "100px 0px", threshold: 0.01 });
+
+                for (var i = 0; i < kartinki.length; i++) {
+                    nablyudatel.observe(kartinki[i]);
+                }
+            } else {
+                for (var j = 0; j < kartinki.length; j++) {
+                    zagruzitKartinku(kartinki[j]);
+                }
+            }
+        })();
+
+        (function dvizhenieFona() {
+            var kadr = 0;
+            var sdvigX = 0;
+            var sdvigY = 0;
+
+            function obnovitPoziciyu() {
+                kadr = 0;
+                var prokrutka = Math.max(
+                    window.pageYOffset || 0,
+                    document.documentElement.scrollTop || 0,
+                    document.body.scrollTop || 0
+                );
+                var poziciyaX = "calc(50% + " + sdvigX.toFixed(1) + "px)";
+                var poziciyaY = (-prokrutka * 0.35 + sdvigY).toFixed(1) + "px";
+                document.body.style.backgroundPosition = poziciyaX + " " + poziciyaY;
+            }
+
+            function zaplanirovat() {
+                if (!kadr) {
+                    kadr = window.requestAnimationFrame(obnovitPoziciyu);
+                }
+            }
+
+            window.addEventListener("scroll", zaplanirovat, { passive: true });
+            document.body.addEventListener("scroll", zaplanirovat, { passive: true });
+
+            if (window.matchMedia && window.matchMedia("(pointer: fine)").matches) {
+                window.addEventListener("mousemove", function (sobytie) {
+                    var nx = sobytie.clientX / window.innerWidth - 0.5;
+                    var ny = sobytie.clientY / window.innerHeight - 0.5;
+                    sdvigX = -nx * 24;
+                    sdvigY = -ny * 18;
+                    zaplanirovat();
+                }, { passive: true });
+            }
+
+            obnovitPoziciyu();
+        })();
+
+        document.addEventListener("DOMContentLoaded", function () {
+            var tekstBlok = document.querySelector(".textProza");
+            var kolonkaSnosok = document.querySelector(".snoskiKolonka");
+            if (!tekstBlok || !kolonkaSnosok) return;
+
+            var snoski = tekstBlok.querySelectorAll(".snoska");
+            var uzkiyEkran = window.matchMedia("(max-width: 540px)");
+
+            if (snoski.length > 0) {
+                var zametki = [];
+
+                for (var i = 0; i < snoski.length; i++) {
+                    var slovoElement = snoski[i];
+                    var slovo = slovoElement.textContent.trim();
+                    var znachenie = slovoElement.getAttribute("data-text") || "";
+
+                    var zapis = document.createElement("div");
+                    var zapisAbzac = document.createElement("p");
+                    var knopkaSvernut = document.createElement("button");
+
+                    knopkaSvernut.type = "button";
+                    knopkaSvernut.textContent = "Свернуть";
+                    knopkaSvernut.classList.add("buttonToggle");
+
+                    zapisAbzac.textContent = "Слово «" + slovo + "» означает: " + znachenie;
+                    zapis.appendChild(zapisAbzac);
+                    zapis.appendChild(knopkaSvernut);
+                    zapis.classList.add("zapisItog");
+
+                    kolonkaSnosok.appendChild(zapis);
+                    zametki.push({ slovoElement: slovoElement, zapis: zapis });
+                }
+
+                function ochistitPodsvetku() {
+                    for (var i = 0; i < zametki.length; i++) {
+                        zametki[i].slovoElement.classList.remove("aktivna");
+                    }
+                }
+
+                function rasstavitZametki() {
+                    if (uzkiyEkran.matches) return;
+                    var bazaTop = kolonkaSnosok.getBoundingClientRect().top;
+                    var predNiz = 0;
+
+                    for (var i = 0; i < zametki.length; i++) {
+                        var rect = zametki[i].slovoElement.getBoundingClientRect();
+                        var poziciyaTop = Math.max(0, Math.round(rect.top - bazaTop));
+                        if (poziciyaTop < predNiz + 12 && i > 0) {
+                            poziciyaTop = predNiz + 12;
+                        }
+                        zametki[i].zapis.style.top = poziciyaTop + "px";
+                        predNiz = poziciyaTop + 44;
+                    }
+                }
+
+                rasstavitZametki();
+                window.addEventListener("resize", rasstavitZametki);
+                if (document.fonts && document.fonts.ready) {
+                    document.fonts.ready.then(rasstavitZametki);
+                }
+
+                kolonkaSnosok.addEventListener("click", function (sobytie) {
+                    var nazhatayaZametka = sobytie.target.closest(".zapisItog");
+                    if (!nazhatayaZametka) return;
+
+                    if (sobytie.target.closest(".buttonToggle")) {
+                        nazhatayaZametka.classList.remove("razvernut");
+                        for (var k = 0; k < zametki.length; k++) {
+                            if (zametki[k].zapis === nazhatayaZametka) {
+                                zametki[k].slovoElement.classList.remove("aktivna");
+                            }
+                        }
+                        return;
+                    }
+
+                    if (!nazhatayaZametka.classList.contains("razvernut")) {
+                        nazhatayaZametka.classList.add("razvernut");
+                        for (var i = 0; i < zametki.length; i++) {
+                            if (zametki[i].zapis === nazhatayaZametka) {
+                                zametki[i].slovoElement.classList.add("aktivna");
+                            }
+                        }
+                    }
+                });
+
+                var fonOkna = document.createElement("div");
+                fonOkna.className = "snoskaPopupBackdrop";
+                fonOkna.hidden = true;
+                fonOkna.setAttribute("role", "dialog");
+                fonOkna.setAttribute("aria-modal", "true");
+
+                var okno = document.createElement("div");
+                okno.className = "snoskaPopup";
+
+                var tekstOkna = document.createElement("p");
+                var knopkaZakryt = document.createElement("button");
+                knopkaZakryt.type = "button";
+                knopkaZakryt.className = "buttonToggle";
+                knopkaZakryt.textContent = "Закрыть";
+
+                okno.appendChild(tekstOkna);
+                okno.appendChild(knopkaZakryt);
+                fonOkna.appendChild(okno);
+                document.body.appendChild(fonOkna);
+
+                function zakrytOkno() {
+                    fonOkna.hidden = true;
+                }
+
+                function otkrytOkno(slovoElement) {
+                    var slovo = slovoElement.textContent.trim();
+                    var znachenie = slovoElement.getAttribute("data-text") || "";
+                    tekstOkna.textContent = "Слово «" + slovo + "» означает: " + znachenie;
+                    fonOkna.hidden = false;
+                }
+
+                tekstBlok.addEventListener("click", function (sobytie) {
+                    var slovoElement = sobytie.target.closest(".snoska");
+                    if (!slovoElement) return;
+
+                    if (uzkiyEkran.matches) {
+                        otkrytOkno(slovoElement);
+                        return;
+                    }
+
+                    for (var i = 0; i < zametki.length; i++) {
+                        if (zametki[i].slovoElement === slovoElement) {
+                            var zapis = zametki[i].zapis;
+                            var uzheOtkryta = zapis.classList.contains("razvernut");
+                            if (uzheOtkryta) {
+                                zapis.classList.remove("razvernut");
+                                slovoElement.classList.remove("aktivna");
+                            } else {
+                                zapis.classList.add("razvernut");
+                                slovoElement.classList.add("aktivna");
+                            }
+                            break;
+                        }
+                    }
+                });
+
+                knopkaZakryt.addEventListener("click", zakrytOkno);
+                fonOkna.addEventListener("click", function (sobytie) {
+                    if (sobytie.target === fonOkna) zakrytOkno();
+                });
+                document.addEventListener("keydown", function (sobytie) {
+                    if (sobytie.key === "Escape" && !fonOkna.hidden) zakrytOkno();
+                });
+
+                function priIzmeneniiShiriny(sobytie) {
+                    if (!sobytie.matches) {
+                        zakrytOkno();
+                        ochistitPodsvetku();
+                        rasstavitZametki();
+                    }
+                }
+
+                if (uzkiyEkran.addEventListener) {
+                    uzkiyEkran.addEventListener("change", priIzmeneniiShiriny);
+                } else if (uzkiyEkran.addListener) {
+                    uzkiyEkran.addListener(priIzmeneniiShiriny);
+                }
+            }
+        });
+    </script>
+</body>
+</html>

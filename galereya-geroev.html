@@ -1,0 +1,2558 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Боги или Жемчужина — Галерея героев романа</title>
+    <meta
+      name="description"
+      content="Литературный путеводитель и портретная галерея ключевых персонажей стихотворного романа «Боги или Жемчужина»."
+    />
+    <meta property="og:title" content="Боги или Жемчужина — Галерея героев романа" />
+    <meta
+      property="og:description"
+      content="Литературный путеводитель и портретная галерея ключевых персонажей стихотворного романа «Боги или Жемчужина»."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-canvas: #fbf9f5;
+        --bg-surface: #ffffff;
+        --bg-muted: #f4efe6;
+        --bg-inset: #f1ece2;
+        --text-main: #1c1917;
+        --text-body: #292524;
+        --text-muted: #57534e;
+        --text-subtle: #78716c;
+        --border-hairline: #e5dfd5;
+        --border-strong: #d8cebc;
+        --border-hover: #a8967a;
+        --accent-lapis: #1e3a5f;
+        --accent-lapis-hover: #162c49;
+        --accent-terracotta: #8c3b2b;
+        --accent-bronze: #8a6220;
+        --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+        --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        --radius-md: 8px;
+        --radius-lg: 12px;
+        --container-max: 1200px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        background-color: var(--bg-canvas);
+        color: var(--text-main);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background-color: var(--bg-canvas);
+        color: var(--text-main);
+      }
+
+      ::selection {
+        background: rgba(30, 58, 95, 0.14);
+        color: var(--accent-lapis);
+      }
+
+      button,
+      input {
+        font-family: inherit;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--accent-lapis);
+        outline-offset: 2px;
+      }
+
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      .text-balance {
+        text-wrap: balance;
+      }
+
+      .container {
+        width: 100%;
+        max-width: var(--container-max);
+        margin: 0 auto;
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      @media (min-width: 640px) {
+        .container {
+          padding-left: 24px;
+          padding-right: 24px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .container {
+          padding-left: 32px;
+          padding-right: 32px;
+        }
+      }
+
+      
+
+      .site-top-bar {
+        border-bottom: 1px solid var(--border-hairline);
+        background-color: rgba(244, 239, 230, 0.72);
+      }
+
+      .site-top-inner {
+        min-height: 38px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px 20px;
+        padding-top: 6px;
+        padding-bottom: 6px;
+      }
+
+      .site-top-nav {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px 14px;
+        font-size: 0.8125rem;
+        font-weight: 500;
+        color: var(--accent-lapis);
+      }
+
+      .site-top-nav a {
+        white-space: nowrap;
+        transition: color 150ms ease;
+      }
+
+      .site-top-nav a:hover {
+        color: var(--accent-terracotta);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .site-top-sep {
+        color: var(--border-hover);
+        user-select: none;
+      }
+
+      .site-top-label {
+        font-size: 0.75rem;
+        color: var(--text-muted);
+        white-space: nowrap;
+      }
+
+      .hero-actions {
+        margin-top: 24px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 9px 18px;
+        font-size: 0.8125rem;
+        font-weight: 500;
+        color: var(--accent-lapis);
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-md);
+        cursor: pointer;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+      }
+
+      .btn-secondary:hover {
+        border-color: var(--accent-lapis);
+        background-color: var(--bg-muted);
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 20px;
+      }
+
+      .footer-links a {
+        font-weight: 500;
+        color: var(--accent-lapis);
+        white-space: nowrap;
+      }
+
+      .footer-links a:hover {
+        color: var(--accent-terracotta);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        background-color: rgba(251, 249, 245, 0.95);
+        backdrop-filter: blur(6px);
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .header-inner {
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+      }
+
+      .brand-wordmark {
+        font-family: var(--font-serif);
+        font-size: 1.35rem;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        color: var(--text-main);
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      @media (min-width: 640px) {
+        .brand-wordmark {
+          font-size: 1.5rem;
+        }
+      }
+
+      .header-nav {
+        display: none;
+        align-items: center;
+        gap: 24px;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--text-muted);
+      }
+
+      @media (min-width: 768px) {
+        .header-nav {
+          display: flex;
+        }
+      }
+
+      .header-nav a {
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: color 150ms ease;
+      }
+
+      .header-nav a:hover {
+        color: var(--text-main);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 9px 18px;
+        font-size: 0.8125rem;
+        font-weight: 500;
+        color: var(--bg-canvas);
+        background-color: var(--accent-lapis);
+        border: 1px solid transparent;
+        border-radius: var(--radius-md);
+        cursor: pointer;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: background-color 150ms ease, transform 150ms ease;
+      }
+
+      .btn-primary:hover {
+        background-color: var(--accent-lapis-hover);
+      }
+
+      .progress-track {
+        height: 2px;
+        width: 100%;
+        background: transparent;
+        overflow: hidden;
+      }
+
+      .progress-bar {
+        height: 100%;
+        width: 0%;
+        background-color: rgba(138, 98, 32, 0.72);
+        transition: width 150ms ease-out;
+      }
+
+      
+      .hero-section {
+        border-bottom: 1px solid var(--border-hairline);
+        background: radial-gradient(ellipse at top right, rgba(214, 206, 190, 0.28), transparent 58%);
+      }
+
+      .hero-inner {
+        padding-top: 48px;
+        padding-bottom: 48px;
+      }
+
+      @media (min-width: 1024px) {
+        .hero-inner {
+          padding-top: 72px;
+          padding-bottom: 72px;
+        }
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 40px;
+        align-items: stretch;
+      }
+
+      @media (min-width: 1024px) {
+        .hero-grid {
+          grid-template-columns: 7fr 5fr;
+          gap: 48px;
+        }
+      }
+
+      .hero-copy {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .kicker-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--text-muted);
+      }
+
+      .hero-title {
+        margin: 16px 0 0;
+        font-family: var(--font-serif);
+        font-weight: 600;
+        font-size: clamp(2.25rem, 4.2vw, 3.65rem);
+        line-height: 1.06;
+        letter-spacing: -0.015em;
+        color: var(--text-main);
+        text-wrap: balance;
+      }
+
+      .hero-lead {
+        margin: 24px 0 0;
+        max-width: 42rem;
+        font-size: 1.05rem;
+        line-height: 1.75;
+        color: var(--text-body);
+      }
+
+      .hero-lead::first-letter {
+        font-family: var(--font-serif);
+        font-size: 3.15rem;
+        font-weight: 600;
+        float: left;
+        margin-right: 12px;
+        margin-top: 4px;
+        line-height: 0.82;
+        color: var(--accent-terracotta);
+      }
+
+      .hero-epigraph {
+        margin-top: 32px;
+        padding-top: 24px;
+        border-top: 1px solid var(--border-strong);
+        max-width: 36rem;
+      }
+
+      .hero-epigraph blockquote {
+        margin: 0;
+        font-family: var(--font-serif);
+        font-style: italic;
+        font-size: 1.35rem;
+        line-height: 1.35;
+        color: var(--text-main);
+      }
+
+      .hero-epigraph p {
+        margin: 8px 0 0;
+        font-size: 0.75rem;
+        letter-spacing: 0.03em;
+        color: var(--text-muted);
+      }
+
+      
+      .diptych-wrap {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .diptych-frame {
+        position: relative;
+        padding: 20px;
+        background-color: var(--bg-muted);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-lg);
+      }
+
+      .corner-filigree {
+        position: absolute;
+        width: 24px;
+        height: 24px;
+        color: var(--accent-bronze);
+        pointer-events: none;
+      }
+
+      .corner-tl { top: 8px; left: 8px; }
+      .corner-tr { top: 8px; right: 8px; transform: rotate(90deg); }
+      .corner-br { bottom: 8px; right: 8px; transform: rotate(180deg); }
+      .corner-bl { bottom: 8px; left: 8px; transform: rotate(-90deg); }
+
+      .diptych-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+
+      .diptych-card-btn {
+        display: block;
+        width: 100%;
+        padding: 0;
+        border: none;
+        background: transparent;
+        text-align: left;
+        cursor: pointer;
+        border-radius: var(--radius-md);
+      }
+
+      .diptych-caption {
+        margin: 10px 0 0;
+        font-family: var(--font-serif);
+        font-style: italic;
+        font-size: 0.8125rem;
+        color: var(--text-muted);
+        transition: color 150ms ease;
+      }
+
+      .diptych-card-btn:hover .diptych-caption {
+        color: var(--accent-lapis);
+      }
+
+      .diptych-footer {
+        margin-top: 16px;
+        padding-top: 12px;
+        border-top: 1px solid var(--border-strong);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 0.75rem;
+        color: var(--text-muted);
+      }
+
+      .diptych-footer span:last-child {
+        font-family: var(--font-serif);
+        font-style: italic;
+        color: var(--accent-bronze);
+      }
+
+      
+      .summary-strip {
+        margin-top: 48px;
+        padding-top: 32px;
+        border-top: 1px solid var(--border-hairline);
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px 32px;
+      }
+
+      @media (min-width: 1024px) {
+        .summary-strip {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+
+      .summary-num {
+        font-family: var(--font-serif);
+        font-size: 2rem;
+        font-weight: 600;
+        color: var(--text-main);
+        line-height: 1.1;
+      }
+
+      .summary-num.accent {
+        color: var(--accent-terracotta);
+      }
+
+      .summary-label {
+        margin-top: 4px;
+        font-size: 0.875rem;
+        color: var(--text-muted);
+      }
+
+      
+      .portrait-box {
+        position: relative;
+        overflow: hidden;
+        background-color: #efe9dd;
+        aspect-ratio: 3 / 4;
+        user-select: none;
+      }
+
+      .portrait-box.rounded {
+        border-radius: var(--radius-md);
+        border: 1px solid var(--border-strong);
+      }
+
+      .portrait-box img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top center;
+        transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .group-hover-zoom:hover .portrait-box img,
+      .diptych-card-btn:hover .portrait-box img {
+        transform: scale(1.03);
+      }
+
+      .portrait-inner-hairline {
+        position: absolute;
+        inset: 10px;
+        border: 1px solid rgba(251, 249, 245, 0.38);
+        border-radius: 2px;
+        pointer-events: none;
+      }
+
+      .portrait-plate-overlay {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 76px;
+        background: linear-gradient(to top, rgba(28, 25, 23, 0.72), rgba(28, 25, 23, 0.22), transparent);
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        padding: 0 16px 12px;
+        pointer-events: none;
+      }
+
+      .portrait-plate-label {
+        font-family: var(--font-serif);
+        font-style: italic;
+        font-size: 0.75rem;
+        letter-spacing: 0.04em;
+        color: rgba(251, 249, 245, 0.92);
+      }
+
+      .portrait-fallback {
+        width: 100%;
+        height: 100%;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        padding: 24px;
+        background: linear-gradient(135deg, #f4efe6 0%, #eae2d3 55%, #dfd5c3 100%);
+        color: var(--accent-lapis);
+        text-align: center;
+      }
+
+      .portrait-fallback span {
+        font-family: var(--font-serif);
+        font-size: 1.125rem;
+        font-weight: 500;
+        color: var(--text-main);
+      }
+
+      
+      .section-pad {
+        padding-top: 56px;
+        padding-bottom: 56px;
+      }
+
+      @media (min-width: 640px) {
+        .section-pad {
+          padding-top: 76px;
+          padding-bottom: 76px;
+        }
+      }
+
+      .section-kicker {
+        margin: 0;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--text-muted);
+      }
+
+      .section-title {
+        margin: 8px 0 0;
+        font-family: var(--font-serif);
+        font-size: clamp(1.875rem, 3vw, 2.5rem);
+        font-weight: 600;
+        line-height: 1.15;
+        color: var(--text-main);
+        text-wrap: balance;
+      }
+
+      .gallery-header {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        padding-bottom: 32px;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      @media (min-width: 1024px) {
+        .gallery-header {
+          flex-direction: row;
+          align-items: flex-end;
+          justify-content: space-between;
+        }
+      }
+
+      .search-box {
+        position: relative;
+        width: 100%;
+      }
+
+      @media (min-width: 640px) {
+        .search-box {
+          width: 268px;
+        }
+      }
+
+      .search-icon {
+        position: absolute;
+        left: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 16px;
+        height: 16px;
+        color: var(--text-muted);
+        pointer-events: none;
+      }
+
+      .search-input {
+        width: 100%;
+        height: 40px;
+        padding: 0 36px 0 40px;
+        font-size: 0.875rem;
+        color: var(--text-main);
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-md);
+        transition: border-color 150ms ease;
+      }
+
+      .search-input::placeholder {
+        color: var(--text-subtle);
+      }
+
+      .search-input:focus {
+        outline: none;
+        border-color: var(--accent-lapis);
+      }
+
+      .search-clear {
+        position: absolute;
+        right: 8px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 28px;
+        height: 28px;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        background: transparent;
+        color: var(--text-muted);
+        cursor: pointer;
+        border-radius: 6px;
+      }
+
+      .search-clear.visible {
+        display: inline-flex;
+      }
+
+      .search-clear:hover {
+        color: var(--text-main);
+      }
+
+      .filter-bar {
+        margin-top: 24px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .tablist {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px;
+        padding: 4px;
+        background-color: var(--bg-inset);
+        border-radius: var(--radius-md);
+      }
+
+      .tab-btn {
+        padding: 8px 14px;
+        font-size: 0.8125rem;
+        font-weight: 500;
+        color: var(--text-muted);
+        background: transparent;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
+      }
+
+      .tab-btn:hover {
+        color: var(--text-main);
+      }
+
+      .tab-btn[aria-selected='true'] {
+        background-color: var(--bg-surface);
+        color: var(--text-main);
+        box-shadow: 0 1px 2px rgba(28, 25, 23, 0.06);
+      }
+
+      .results-count {
+        margin: 0;
+        font-size: 0.75rem;
+        color: var(--text-muted);
+      }
+
+      
+      .cards-grid {
+        margin-top: 32px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      @media (min-width: 768px) {
+        .cards-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .cards-grid {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 32px;
+        }
+      }
+
+      .char-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        transition: border-color 200ms ease, transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .char-card:hover {
+        border-color: var(--border-hover);
+      }
+
+      .card-img-trigger {
+        display: block;
+        width: 100%;
+        padding: 0;
+        border: none;
+        border-bottom: 1px solid var(--border-hairline);
+        background: transparent;
+        text-align: left;
+        cursor: pointer;
+      }
+
+      .card-body {
+        padding: 24px 26px;
+      }
+
+      .card-meta-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .card-meta-text {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.75rem;
+        color: var(--text-muted);
+      }
+
+      .card-emblem {
+        width: 24px;
+        height: 24px;
+        color: var(--accent-bronze);
+        flex-shrink: 0;
+      }
+
+      .card-title {
+        margin: 12px 0 0;
+        font-family: var(--font-serif);
+        font-size: 1.65rem;
+        font-weight: 600;
+        line-height: 1.18;
+        color: var(--text-main);
+      }
+
+      .card-alt {
+        margin: 4px 0 0;
+        font-size: 0.8125rem;
+        font-weight: 500;
+        color: var(--accent-terracotta);
+      }
+
+      .card-role {
+        margin: 6px 0 0;
+        font-size: 0.75rem;
+        color: var(--text-muted);
+      }
+
+      .card-desc {
+        margin: 16px 0 0;
+        padding-top: 16px;
+        border-top: 1px solid #f0eae0;
+        font-size: 0.9375rem;
+        line-height: 1.62;
+        color: var(--text-body);
+      }
+
+      .card-footer {
+        padding: 16px 26px;
+        background-color: #faf7f1;
+        border-top: 1px solid var(--border-hairline);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .card-symbol {
+        font-size: 0.75rem;
+        color: var(--text-muted);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .card-more-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 4px 0;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--accent-lapis);
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: color 150ms ease;
+      }
+
+      .card-more-btn:hover {
+        color: var(--accent-terracotta);
+      }
+
+      .card-more-btn svg {
+        width: 16px;
+        height: 16px;
+        transition: transform 150ms ease;
+      }
+
+      .char-card:hover .card-more-btn svg {
+        transform: translateX(3px);
+      }
+
+      .empty-state {
+        margin-top: 40px;
+        padding: 64px 24px;
+        text-align: center;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-lg);
+      }
+
+      .empty-state h3 {
+        margin: 0;
+        font-family: var(--font-serif);
+        font-size: 1.625rem;
+        font-weight: 600;
+        color: var(--text-main);
+      }
+
+      .empty-state p {
+        margin: 8px 0 20px;
+        font-size: 0.875rem;
+        color: var(--text-muted);
+      }
+
+      
+      .ornamental-divider {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+      }
+
+      .ornamental-line-l {
+        height: 1px;
+        flex: 1;
+        background: linear-gradient(to right, transparent, var(--border-strong), #c9b99e);
+      }
+
+      .ornamental-line-r {
+        height: 1px;
+        flex: 1;
+        background: linear-gradient(to left, transparent, var(--border-strong), #c9b99e);
+      }
+
+      .ornamental-svg {
+        width: 112px;
+        height: 24px;
+        color: var(--accent-bronze);
+        flex-shrink: 0;
+      }
+
+      
+      .worlds-section {
+        margin-top: 40px;
+        background-color: rgba(244, 239, 230, 0.72);
+        border-top: 1px solid var(--border-hairline);
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .worlds-intro {
+        max-width: 42rem;
+      }
+
+      .worlds-intro p.desc {
+        margin: 12px 0 0;
+        font-size: 0.9375rem;
+        line-height: 1.68;
+        color: var(--text-muted);
+      }
+
+      .worlds-list {
+        margin-top: 40px;
+        border-top: 1px solid var(--border-strong);
+        border-bottom: 1px solid var(--border-strong);
+      }
+
+      .world-row {
+        padding: 28px 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+        align-items: start;
+        border-top: 1px solid var(--border-strong);
+      }
+
+      .world-row:first-child {
+        border-top: none;
+      }
+
+      @media (min-width: 1024px) {
+        .world-row {
+          grid-template-columns: 4fr 4fr 4fr;
+          gap: 32px;
+        }
+      }
+
+      .world-head {
+        display: flex;
+        align-items: baseline;
+        gap: 16px;
+      }
+
+      .world-roman {
+        font-family: var(--font-serif);
+        font-size: 1.875rem;
+        font-weight: 600;
+        color: var(--accent-terracotta);
+        width: 34px;
+        flex-shrink: 0;
+      }
+
+      .world-title {
+        margin: 0;
+        font-family: var(--font-serif);
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: var(--text-main);
+      }
+
+      .world-subtitle {
+        margin: 4px 0 0;
+        font-size: 0.75rem;
+        color: var(--text-muted);
+      }
+
+      .world-motif {
+        font-size: 0.875rem;
+        line-height: 1.6;
+        color: var(--text-main);
+      }
+
+      .world-motif span.label {
+        color: var(--text-muted);
+      }
+
+      .world-atmosphere {
+        margin: 0;
+        font-size: 0.9375rem;
+        line-height: 1.68;
+        color: var(--text-body);
+      }
+
+      
+      .symbols-grid {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      @media (min-width: 768px) {
+        .symbols-grid {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 32px;
+        }
+      }
+
+      .symbol-card {
+        position: relative;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-lg);
+        padding: 26px;
+      }
+
+      .symbol-index {
+        font-size: 0.75rem;
+        color: var(--accent-bronze);
+      }
+
+      .symbol-title {
+        margin: 12px 0 0;
+        font-family: var(--font-serif);
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: var(--text-main);
+      }
+
+      .symbol-sub {
+        margin: 4px 0 0;
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: var(--text-muted);
+      }
+
+      .symbol-text {
+        margin: 16px 0 0;
+        padding-top: 16px;
+        border-top: 1px solid #f0eae0;
+        font-size: 0.9375rem;
+        line-height: 1.65;
+        color: var(--text-body);
+      }
+
+      
+      .site-footer {
+        border-top: 1px solid var(--border-hairline);
+        background-color: var(--bg-muted);
+      }
+
+      .footer-inner {
+        padding-top: 32px;
+        padding-bottom: 32px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        font-size: 0.875rem;
+        color: var(--text-muted);
+      }
+
+      @media (min-width: 640px) {
+        .footer-inner {
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+        }
+      }
+
+      .footer-top-link {
+        font-weight: 500;
+        color: var(--accent-lapis);
+        white-space: nowrap;
+      }
+
+      .footer-top-link:hover {
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+
+      
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+        background-color: rgba(28, 25, 23, 0.62);
+        backdrop-filter: blur(2px);
+      }
+
+      .modal-backdrop.open {
+        display: flex;
+      }
+
+      .modal-dialog {
+        width: 100%;
+        max-width: 896px;
+        max-height: 90vh;
+        overflow-y: auto;
+        background-color: var(--bg-canvas);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-lg);
+        box-shadow: 0 25px 50px -12px rgba(28, 25, 23, 0.35);
+      }
+
+      .modal-header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 16px 24px;
+        background-color: rgba(251, 249, 245, 0.96);
+        backdrop-filter: blur(4px);
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .modal-header-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.75rem;
+        color: var(--text-muted);
+      }
+
+      .modal-close-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border: none;
+        background: transparent;
+        color: var(--text-muted);
+        border-radius: var(--radius-md);
+        cursor: pointer;
+        transition: background-color 150ms ease, color 150ms ease;
+      }
+
+      .modal-close-btn:hover {
+        background-color: #efeae0;
+        color: var(--text-main);
+      }
+
+      .modal-body {
+        padding: 24px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        align-items: start;
+      }
+
+      @media (min-width: 768px) {
+        .modal-body {
+          padding: 32px;
+          grid-template-columns: 5fr 7fr;
+          gap: 32px;
+        }
+      }
+
+      .modal-plate-caption {
+        margin: 10px 0 0;
+        text-align: center;
+        font-family: var(--font-serif);
+        font-style: italic;
+        font-size: 0.75rem;
+        color: var(--text-muted);
+      }
+
+      .modal-title-row {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .modal-title {
+        margin: 0;
+        font-family: var(--font-serif);
+        font-size: clamp(1.875rem, 3vw, 2.375rem);
+        font-weight: 600;
+        line-height: 1.12;
+        color: var(--text-main);
+      }
+
+      .modal-emblem-box {
+        width: 48px;
+        height: 48px;
+        border-radius: var(--radius-md);
+        background-color: var(--bg-muted);
+        border: 1px solid var(--border-hairline);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--accent-lapis);
+        flex-shrink: 0;
+      }
+
+      .modal-prose {
+        margin-top: 18px;
+        padding-top: 18px;
+        border-top: 1px solid var(--border-hairline);
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .modal-prose p {
+        margin: 0;
+        line-height: 1.68;
+      }
+
+      .modal-prose .lead {
+        font-size: 1rem;
+        color: var(--text-main);
+      }
+
+      .modal-prose .detail {
+        font-size: 0.9375rem;
+        color: var(--text-muted);
+      }
+
+      .modal-quote {
+        margin-top: 18px;
+        padding: 16px 0;
+        border-top: 1px solid var(--border-hairline);
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .modal-quote p.line {
+        margin: 0;
+        font-family: var(--font-serif);
+        font-style: italic;
+        font-size: 1.25rem;
+        line-height: 1.35;
+        color: var(--text-main);
+      }
+
+      .modal-quote p.src {
+        margin: 6px 0 0;
+        font-size: 0.75rem;
+        color: var(--text-muted);
+      }
+
+      .modal-dl {
+        margin: 18px 0 0;
+        display: grid;
+        gap: 14px;
+        font-size: 0.875rem;
+      }
+
+      .modal-dl-row {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      @media (min-width: 640px) {
+        .modal-dl-row {
+          flex-direction: row;
+          justify-content: space-between;
+        }
+      }
+
+      .modal-dl dt {
+        color: var(--text-muted);
+      }
+
+      .modal-dl dd {
+        margin: 0;
+        font-weight: 500;
+        color: var(--text-main);
+      }
+
+      .traits-list {
+        margin: 8px 0 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .traits-list li {
+        display: flex;
+        align-items: baseline;
+        gap: 12px;
+        font-weight: 400;
+        line-height: 1.55;
+        color: var(--text-main);
+      }
+
+      .traits-list .num {
+        font-size: 0.75rem;
+        color: var(--accent-bronze);
+        flex-shrink: 0;
+      }
+
+      .modal-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 16px 24px;
+        background-color: var(--bg-muted);
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .modal-nav-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 16px;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--text-main);
+        background: transparent;
+        border: none;
+        border-radius: var(--radius-md);
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background-color 150ms ease;
+      }
+
+      .modal-nav-btn:hover {
+        background-color: #eae3d5;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  <script src="/_aistudio-iframe.js?v=b4dec409"></script></head>
+  <body>
+    <header class="site-header">
+      <div class="site-top-bar">
+        <div class="container site-top-inner">
+          <nav class="site-top-nav" aria-label="Навигация по сайту">
+            <a href="index.html">Главная</a>
+            <span class="site-top-sep" aria-hidden="true">·</span>
+            <a href="biblioteka.html">Библиотека</a>
+            <span class="site-top-sep" aria-hidden="true">·</span>
+            <a href="bogi-ili-zhemchuzhina.html">Роман «Боги или Жемчужина»</a>
+          </nav>
+          <span class="site-top-label">Галерея героев</span>
+        </div>
+      </div>
+      <div class="container header-inner">
+        <a href="bogi-ili-zhemchuzhina.html" class="brand-wordmark">Боги или Жемчужина</a>
+
+        <nav class="header-nav" aria-label="Основная навигация">
+          <a href="#about">О романе</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#worlds">Миры и эпохи</a>
+          <a href="#symbols">Символы</a>
+        </nav>
+
+        <button type="button" id="headerAllBtn" class="btn-primary">Все герои</button>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-bar" id="readingProgressBar"></div>
+      </div>
+    </header>
+
+    <main style="flex: 1">
+      <section id="about" class="hero-section">
+        <div class="container hero-inner">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div>
+                <div class="kicker-row">
+                  <span>Литературный путеводитель</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Стихотворный роман</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Галерея образов</span>
+                </div>
+
+                <h1 class="hero-title">Галерея героев романа «Боги или Жемчужина»</h1>
+
+                <p class="hero-lead">
+                  В сердце этого стихотворного романа — вечное столкновение живого, свободного
+                  чувства и непреклонного миропорядка. На страницах книги переплетаются античный
+                  Олимп, пески Древнего Египта, тишина японских сосен и ритм современного города, а
+                  рядом с богами и титанами живут герои, чьи характеры раскрываются через сны,
+                  воспоминания и внутренний выбор.
+                </p>
+              </div>
+
+              <div class="hero-epigraph">
+                <blockquote>
+                  «Словно в бездну — будто Прометей, я взлетаю верно; млею, как Тесей — плывя в
+                  пучину, что есть бренна...»
+                </blockquote>
+                <p>Из авторского вступления к роману</p>
+              </div>
+
+              <div class="hero-actions">
+                <a href="bogi-ili-zhemchuzhina.html" class="btn-primary">Перейти к роману</a>
+                <a href="biblioteka.html" class="btn-secondary">Библиотека</a>
+                <a href="index.html" class="btn-secondary">Главная</a>
+              </div>
+            </div>
+
+            <div class="diptych-wrap">
+              <div class="diptych-frame">
+                <svg class="corner-filigree corner-tl" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                  <path d="M2 22V6C2 3.8 3.8 2 6 2H22" stroke="currentColor" stroke-width="1.15" opacity="0.7" />
+                  <path d="M6 16V8C6 6.9 6.9 6 8 6H16" stroke="currentColor" stroke-width="0.9" opacity="0.45" />
+                  <circle cx="6" cy="6" r="1.3" fill="currentColor" opacity="0.7" />
+                </svg>
+                <svg class="corner-filigree corner-tr" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                  <path d="M2 22V6C2 3.8 3.8 2 6 2H22" stroke="currentColor" stroke-width="1.15" opacity="0.7" />
+                  <path d="M6 16V8C6 6.9 6.9 6 8 6H16" stroke="currentColor" stroke-width="0.9" opacity="0.45" />
+                  <circle cx="6" cy="6" r="1.3" fill="currentColor" opacity="0.7" />
+                </svg>
+                <svg class="corner-filigree corner-br" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                  <path d="M2 22V6C2 3.8 3.8 2 6 2H22" stroke="currentColor" stroke-width="1.15" opacity="0.7" />
+                  <path d="M6 16V8C6 6.9 6.9 6 8 6H16" stroke="currentColor" stroke-width="0.9" opacity="0.45" />
+                  <circle cx="6" cy="6" r="1.3" fill="currentColor" opacity="0.7" />
+                </svg>
+                <svg class="corner-filigree corner-bl" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                  <path d="M2 22V6C2 3.8 3.8 2 6 2H22" stroke="currentColor" stroke-width="1.15" opacity="0.7" />
+                  <path d="M6 16V8C6 6.9 6.9 6 8 6H16" stroke="currentColor" stroke-width="0.9" opacity="0.45" />
+                  <circle cx="6" cy="6" r="1.3" fill="currentColor" opacity="0.7" />
+                </svg>
+
+                <div class="diptych-grid">
+                  <button type="button" class="diptych-card-btn" data-open-id="agata">
+                    <div class="portrait-box rounded">
+                      <img
+                        src="agata.jpg"
+                        alt="Портрет Агаты (Люпины) с рыжими волосами и жемчужиной"
+                        referrerpolicy="no-referrer"
+                      />
+                      <div class="portrait-inner-hairline" aria-hidden="true"></div>
+                    </div>
+                    <p class="diptych-caption">Илл. I — Агата (Люпина)</p>
+                  </button>
+
+                  <button type="button" class="diptych-card-btn" data-open-id="teon">
+                    <div class="portrait-box rounded">
+                      <img
+                        src="teon.jpg"
+                        alt="Портрет Теона на туманном утёсе с тенью орлиных крыльев и волкодавом рядом"
+                        referrerpolicy="no-referrer"
+                      />
+                      <div class="portrait-inner-hairline" aria-hidden="true"></div>
+                    </div>
+                    <p class="diptych-caption">Илл. II — Теон (Зверь)</p>
+                  </button>
+                </div>
+
+                <div class="diptych-footer">
+                  <span>Центральные образы повествования</span>
+                  <span>Любовь и порядок</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="summary-strip">
+            <div>
+              <div class="summary-num tabular-nums">12</div>
+              <div class="summary-label">Ключевых героев и божеств</div>
+            </div>
+            <div>
+              <div class="summary-num tabular-nums">4</div>
+              <div class="summary-label">Мифологические традиции</div>
+            </div>
+            <div>
+              <div class="summary-num tabular-nums">3</div>
+              <div class="summary-label">Сквозных символа книги</div>
+            </div>
+            <div>
+              <div class="summary-num accent">Без спойлеров</div>
+              <div class="summary-label">Только характеры и атмосфера</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section-pad">
+        <div class="container">
+          <div class="gallery-header">
+            <div>
+              <p class="section-kicker">01. Действующие лица</p>
+              <h2 class="section-title">Портретная галерея персонажей</h2>
+            </div>
+
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input
+                type="search"
+                id="searchInput"
+                class="search-input"
+                placeholder="Поиск по имени или роли..."
+                aria-label="Поиск персонажей"
+              />
+              <button type="button" id="clearSearchBtn" class="search-clear" aria-label="Очистить поиск">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M18 6 6 18M6 6l12 12"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <div class="tablist" role="tablist" aria-label="Фильтр персонажей по группам" id="filterTabs"></div>
+            <p class="results-count tabular-nums" id="resultsCount"></p>
+          </div>
+
+          <div id="cardsGrid" class="cards-grid"></div>
+
+          <div id="emptyState" class="empty-state" style="display: none">
+            <h3>Персонажи по вашему запросу не найдены</h3>
+            <p>Попробуйте изменить поисковую строку или сбросить выбранный фильтр.</p>
+            <button type="button" id="resetFiltersBtn" class="btn-primary">Показать всех героев</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="container">
+        <div class="ornamental-divider" aria-hidden="true">
+          <div class="ornamental-line-l"></div>
+          <svg class="ornamental-svg" viewBox="0 0 120 24" fill="none">
+            <path d="M10 12C22 12 28 5 40 5C47 5 51 8.5 54 12C51 15.5 47 19 40 19C28 19 22 12 10 12Z" stroke="currentColor" stroke-width="1" opacity="0.65" />
+            <path d="M110 12C98 12 92 5 80 5C73 5 69 8.5 66 12C69 15.5 73 19 80 19C92 19 98 12 110 12Z" stroke="currentColor" stroke-width="1" opacity="0.65" />
+            <circle cx="60" cy="12" r="4.5" stroke="currentColor" stroke-width="1.25" />
+            <circle cx="60" cy="12" r="1.5" fill="currentColor" opacity="0.8" />
+            <path d="M2 12H10M110 12H118" stroke="currentColor" stroke-width="1" opacity="0.5" />
+          </svg>
+          <div class="ornamental-line-r"></div>
+        </div>
+      </div>
+
+      <section id="worlds" class="section-pad worlds-section">
+        <div class="container">
+          <div class="worlds-intro">
+            <p class="section-kicker">02. Художественное пространство</p>
+            <h2 class="section-title">Миры и эпохи романа</h2>
+            <p class="desc">
+              Повествование соединяет несколько древних культурных традиций с современной городской
+              линией. Ниже — путеводитель по атмосфере каждого мира без раскрытия сюжетных поворотов.
+            </p>
+          </div>
+
+          <div class="worlds-list" id="worldsList"></div>
+        </div>
+      </section>
+
+      <section id="symbols" class="section-pad">
+        <div class="container">
+          <div class="worlds-intro">
+            <p class="section-kicker">03. Образы и лейтмотивы</p>
+            <h2 class="section-title">Три связующих символа книги</h2>
+          </div>
+
+          <div class="symbols-grid" id="symbolsGrid"></div>
+
+          <div class="ornamental-divider" style="margin-top: 56px" aria-hidden="true">
+            <div class="ornamental-line-l"></div>
+            <svg class="ornamental-svg" viewBox="0 0 120 24" fill="none">
+              <path d="M10 12C22 12 28 5 40 5C47 5 51 8.5 54 12C51 15.5 47 19 40 19C28 19 22 12 10 12Z" stroke="currentColor" stroke-width="1" opacity="0.65" />
+              <path d="M110 12C98 12 92 5 80 5C73 5 69 8.5 66 12C69 15.5 73 19 80 19C92 19 98 12 110 12Z" stroke="currentColor" stroke-width="1" opacity="0.65" />
+              <circle cx="60" cy="12" r="4.5" stroke="currentColor" stroke-width="1.25" />
+              <circle cx="60" cy="12" r="1.5" fill="currentColor" opacity="0.8" />
+              <path d="M2 12H10M110 12H118" stroke="currentColor" stroke-width="1" opacity="0.5" />
+            </svg>
+            <div class="ornamental-line-r"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>Литературная галерея персонажей романа «Боги или Жемчужина»</div>
+        <div class="footer-links">
+          <a href="index.html">Главная</a>
+          <a href="biblioteka.html">Библиотека</a>
+          <a href="bogi-ili-zhemchuzhina.html">Роман «Боги или Жемчужина»</a>
+          <a href="#about" class="footer-top-link">Наверх</a>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      id="characterModal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal-dialog" id="modalDialog">
+        <div class="modal-header">
+          <div class="modal-header-meta" id="modalMeta"></div>
+          <button type="button" id="modalCloseBtn" class="modal-close-btn" aria-label="Закрыть карточку">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <div>
+            <div class="portrait-box rounded">
+              <img id="modalImg" src="" alt="" referrerpolicy="no-referrer" />
+              <div class="portrait-inner-hairline" aria-hidden="true"></div>
+              <div class="portrait-fallback" id="modalFallback"></div>
+            </div>
+            <p class="modal-plate-caption" id="modalPlateCaption"></p>
+          </div>
+
+          <div>
+            <div class="modal-title-row">
+              <div>
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p class="card-alt" id="modalAlt" style="font-size: 0.875rem"></p>
+                <p class="card-role" id="modalRole" style="font-size: 0.875rem"></p>
+              </div>
+              <div class="modal-emblem-box" id="modalEmblem"></div>
+            </div>
+
+            <div class="modal-prose">
+              <p class="lead" id="modalShortDesc"></p>
+              <p class="detail" id="modalFullAnalysis"></p>
+            </div>
+
+            <div class="modal-quote">
+              <p class="line" id="modalMotif"></p>
+              <p class="src" id="modalMotifSource"></p>
+            </div>
+
+            <dl class="modal-dl">
+              <div class="modal-dl-row">
+                <dt>Ключевой символ</dt>
+                <dd id="modalSymbol"></dd>
+              </div>
+              <div>
+                <dt>Грани образа</dt>
+                <dd>
+                  <ul class="traits-list" id="modalTraits"></ul>
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" id="modalPrevBtn" class="modal-nav-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="m12 19-7-7 7-7M19 12H5"></path>
+            </svg>
+            Предыдущий
+          </button>
+          <button type="button" id="modalNextBtn" class="modal-nav-btn">
+            Следующий
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14m-7-7 7 7-7 7"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        const CATEGORIES = [
+          { id: 'all', label: 'Все герои' },
+          { id: 'protagonists', label: 'Главные герои' },
+          { id: 'earthly', label: 'Земное окружение' },
+          { id: 'olympus', label: 'Олимп и титаны' },
+          { id: 'pantheons', label: 'Египет, Япония и Сипил' },
+        ];
+
+        const EMBLEMS = {
+          agata:
+            '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="19" stroke-width="1.2" opacity="0.3"/><circle cx="24" cy="24" r="8.5" stroke-width="1.4"/><path d="M19.5 21.5C20.5 19.5 22.5 18.5 25 18.5" stroke-width="1.2" stroke-linecap="round"/><path d="M24 5V11M24 37V43M5 24H11M37 24H43" stroke-width="1.2" stroke-linecap="round"/></svg>',
+          teon:
+            '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="19" stroke-width="1.2" opacity="0.3"/><path d="M15 34C18 27 22 18 33 12C29 21 26 28 21 35C19 36 16.5 35.5 15 34Z" stroke-width="1.4" stroke-linejoin="round"/><path d="M13 21C16.5 17 22 14.5 28 14" stroke-width="1.1" stroke-linecap="round" opacity="0.65"/></svg>',
+          friends:
+            '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="17" cy="24" r="9.5" stroke-width="1.25" opacity="0.7"/><circle cx="24" cy="24" r="9.5" stroke-width="1.35"/><circle cx="31" cy="24" r="9.5" stroke-width="1.25" opacity="0.7"/></svg>',
+          former:
+            '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="19" stroke-width="1.2" opacity="0.3"/><path d="M15 33L33 15" stroke-width="1.4" stroke-linecap="round"/><path d="M16 17C19 14 23 14 26 17M22 31C25 34 29 34 32 31" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/></svg>',
+          zeus:
+            '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="19" stroke-width="1.2" opacity="0.3"/><path d="M27 10L17 25H24L21 38L31 23H24L27 10Z" stroke-width="1.4" stroke-linejoin="round"/></svg>',
+          aphrodite:
+            '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="19" stroke-width="1.2" opacity="0.3"/><path d="M12 29C15 19 33 19 36 29C31 33 17 33 12 29Z" stroke-width="1.35" stroke-linejoin="round"/><circle cx="24" cy="25" r="3.5" stroke-width="1.35"/></svg>',
+          prometheus:
+            '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="19" stroke-width="1.2" opacity="0.3"/><path d="M24 11C28.5 16.5 31 21 31 25.5C31 29.8 27.8 33 24 33C20.2 33 17 29.8 17 25.5C17 22.5 18.8 19.3 21 16.5C21.5 19 22.8 20.3 24 20.5C23.6 17.5 23.6 14 24 11Z" stroke-width="1.4" stroke-linejoin="round"/><path d="M15 37H33" stroke-width="1.2" stroke-linecap="round" opacity="0.65"/></svg>',
+          hera:
+            '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="19" stroke-width="1.2" opacity="0.3"/><path d="M12 30L15 18L21 24L24 15L27 24L33 18L36 30H12Z" stroke-width="1.35" stroke-linejoin="round"/><circle cx="24" cy="26" r="2" stroke-width="1.2"/></svg>',
+          selena:
+            '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="19" stroke-width="1.2" opacity="0.3"/><path d="M28.5 13.5C22.5 14 17.5 18.8 17.5 24.8C17.5 31 22.5 35.8 28.8 35.8C30.4 35.8 32 35.4 33.4 34.7C27.5 34.3 23.5 29.8 23.5 24.4C23.5 19.3 26.5 15.2 31.2 13.8C30.3 13.6 29.4 13.5 28.5 13.5Z" stroke-width="1.4" stroke-linejoin="round"/></svg>',
+          osiris:
+            '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="19" stroke-width="1.2" opacity="0.3"/><path d="M24 12V36M14 19H34" stroke-width="1.35" stroke-linecap="round"/><path d="M14 19L11 27H17L14 19ZM34 19L31 27H37L34 19Z" stroke-width="1.2" stroke-linejoin="round"/><path d="M18 36H30" stroke-width="1.3" stroke-linecap="round"/></svg>',
+          amaterasu:
+            '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="19" stroke-width="1.2" opacity="0.3"/><circle cx="24" cy="24" r="6.5" stroke-width="1.4"/><path d="M24 9V14M24 34V39M9 24H14M34 24H39M13.5 13.5L17 17M31 31L34.5 34.5M34.5 13.5L31 17M17 31L13.5 34.5" stroke-width="1.2" stroke-linecap="round"/></svg>',
+          tantalus:
+            '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="19" stroke-width="1.2" opacity="0.3"/><path d="M14 33H34M16 29H32" stroke-width="1.25" stroke-linecap="round"/><path d="M18 29V18M24 29V18M30 29V18" stroke-width="1.25" stroke-linecap="round"/><path d="M14 18L24 12L34 18H14Z" stroke-width="1.35" stroke-linejoin="round"/></svg>',
+        };
+
+        const CHARACTERS = [
+          {
+            id: 'agata',
+            index: '01',
+            name: 'Агата',
+            alternateNames: 'Люпина · Люмпина',
+            role: 'Главная героиня, «Жемчужина Афродиты»',
+            category: 'protagonists',
+            categoryLabel: 'Главные герои',
+            sphere: 'Земной мир и сны',
+            symbol: 'Жемчужина и камень-агат',
+            emblem: 'agata',
+            image: 'agata.jpg',
+            imageAlt: 'Портрет Агаты (Люпины) с рыжими волосами и жемчужиной на груди',
+            shortDescription:
+              'Рыжеволосая («медногривая») девушка с карими глазами и тихим внутренним светом. Второе её имя — Люпина — восходит к латинским корням «волк / одинокая» и «свет». Её мир строится на тонком чувстве, одиночестве среди привычной суеты и загадочной связи с прошлыми эпохами.',
+            fullAnalysis:
+              'Агата наделена редкой чуткостью: даже среди равнодушного окружения она остаётся верна внутренней искренности и ищет подлинную близость. Её образ соединяет хрупкость и скрытую стойкость, а ночные видения постепенно приоткрывают ей древнюю память души.',
+            traits: [
+              'Внешность и нрав: «медногривая», кареглазая, созерцательная и верная себе',
+              'Этимология имени: агат и люпин — единство драгоценного камня, цветка и волчьего одиночества',
+              'Художественная роль: нравственный центр романа, через который измеряется искренность каждого героя',
+            ],
+            motif: '«Своим милым светом озаряла неведомые ей тогда места...»',
+            motifSource: 'Освещение образа героини в начале романа',
+          },
+          {
+            id: 'teon',
+            index: '02',
+            name: 'Теон',
+            alternateNames: 'Тузик · Зверь · «Тео»',
+            role: 'Рассказчик романа и хранитель Агаты',
+            category: 'protagonists',
+            categoryLabel: 'Главные герои',
+            sphere: 'Голос повествования',
+            symbol: 'Волчий коготь-камень',
+            emblem: 'teon',
+            image: 'teon.jpg',
+            imageAlt: 'Портрет Теона на туманном утёсе с тенью орлиных крыльев и волкодавом рядом',
+            shortDescription:
+              'Повествователь романа, чьё имя происходит от греческого слова «Тео» — зверь. Загадочный спутник Агаты, совмещающий дикую гордую мощь, верность пса Тузика и память о крыльях под грозным небом. Его голос ведёт читателя через все миры и внутренние противоречия.',
+            fullAnalysis:
+              'В характере Теона сталкиваются долг перед суровым порядком и безраздельная преданность сердцу. Днём он остаётся рядом с героиней в обличье грозного, но преданного волкодава, а в пограничье сна и памяти предстаёт получеловеком-полувоином, несущим на себе груз древней вины и тихой нежности.',
+            traits: [
+              'Двойственная природа: звериная стать и рыцарская преданность в одном лице',
+              'Роль рассказчика: страстная, исповедальная интонация стихотворного монолога',
+              'Прошлое у неба: воспоминания о высоте горных скал и службе верховным силам',
+            ],
+            motif: '«Ты и как волк лесной прекрасен, и ужасен, как дикий, чуждый зверь...»',
+            motifSource: 'Поэтическая характеристика Теона',
+          },
+          {
+            id: 'friends',
+            index: '03',
+            name: 'Худая, Средняя и Полная',
+            alternateNames: 'Подруги Агаты',
+            role: 'Собирательные типы земного окружения',
+            category: 'earthly',
+            categoryLabel: 'Земное окружение',
+            sphere: 'Современный быт',
+            symbol: 'Привычка, слухи и «порядок»',
+            emblem: 'friends',
+            image: 'friends.jpg',
+            imageAlt: 'Живописная композиция трёх подруг Агаты под каменными арками',
+            shortDescription:
+              'Три безымянные спутницы героини — обобщённые портреты обыденного окружения. За ними нет собственных имён, поскольку они воплощают расхожие житейские взгляды: стремление к удобству, зависимость от чужого мнения и веру в заведённый социальный «порядок».',
+            fullAnalysis:
+              'Каждая из троих оттеняет внутреннюю инаковость Агаты. Через их бытовые разговоры, советы «быть как все» и суетливое внимание к внешнему успеху в романе создаётся живой контраст между приземлённой повседневностью и глубокой духовной жизнью главной героини.',
+            traits: [
+              'Худая: резкая и практичная сторонница привычных житейских правил',
+              'Средняя: голос городской молвы и защитница строгого «порядка и закона»',
+              'Полная: образ спокойной бытовой обыденности и житейских забот',
+            ],
+            motif: '«Чтоб был порядок и закон. Всё для порядка создавалось.»',
+            motifSource: 'Философия привычного мира в устах окружения',
+          },
+          {
+            id: 'former',
+            index: '04',
+            name: '«Прежний»',
+            alternateNames: 'Человек из прошлого',
+            role: 'Воплощение условной и холодной привязанности',
+            category: 'earthly',
+            categoryLabel: 'Земное окружение',
+            sphere: 'Современный быт',
+            symbol: 'Гордыня и эмоциональный холод',
+            emblem: 'former',
+            image: 'former.jpg',
+            imageAlt: 'Портрет молодого человека в зимних сумерках возле пустой скамьи',
+            shortDescription:
+              'Безымянный молодой человек из недавнего прошлого Агаты. Его фигура намеренно лишена имени, чтобы подчеркнуть безличность и потребительское отношение, в котором не остаётся места уважению, теплу и равному диалогу.',
+            fullAnalysis:
+              'Образ «Прежнего» служит в романе своеобразным зеркалом: он показывает, насколько разительно отличается внешне благополучная, но эгоистичная связь от подлинной преданности. На его фоне острее ощущается та душевная пустота, из которой вырастает потребность героини в настоящем чувстве.',
+            traits: [
+              'Безымянность образа: символ не личности, а отжившей, холодной привязанности',
+              'Характер: самолюбие, привычка ставить собственное удобство выше чужих чувств',
+              'Композиционная функция: контраст к искреннему и самоотверженному отношению',
+            ],
+            motif: 'Тень уходящего прошлого в зимних сумерках города',
+            motifSource: 'Характеристика образа',
+          },
+          {
+            id: 'zeus',
+            index: '05',
+            name: 'Зевс (Юпитер)',
+            alternateNames: 'Громовержец · Владыка Олимпа',
+            role: 'Воплощение верховного закона, порядка и кары',
+            category: 'olympus',
+            categoryLabel: 'Олимп и титаны',
+            sphere: 'Античный Олимп',
+            symbol: 'Огненная молния',
+            emblem: 'zeus',
+            image: 'zeus.jpg',
+            imageAlt: 'Классический портрет Зевса на фоне грозовых туч и золотой молнии',
+            shortDescription:
+              'Верховный бог Олимпа, хранитель незыблемой иерархии и грозный судья. В художественном мире романа он олицетворяет безличный закон мироздания, который требует покорности и не прощает неповиновения, даже если речь идёт о живом чувстве сердца.',
+            fullAnalysis:
+              'Зевс воплощает саму идею «эгиды богов» — величественного, но сурового порядка, где личная воля меньших существ воспринимается как мятеж. Его образ задаёт главный философский конфликт книги: может ли любовь существовать вопреки воле тех, кто вершит судьбы мира.',
+            traits: [
+              'Власть и закон: олицетворение строгой космической иерархии',
+              'Стихия гнева: грозовые тучи и неумолимая карающая молния',
+              'Роль в конфликте: главный оппонент свободной человеческой и звериной воли',
+            ],
+            motif: 'Верховный суд, перед которым бессильны земные оправдания',
+            motifSource: 'Античная линия романа',
+          },
+          {
+            id: 'aphrodite',
+            index: '06',
+            name: 'Афродита (Венера)',
+            alternateNames: 'Киферея · Богиня любви',
+            role: 'Заступница любящих сердец',
+            category: 'olympus',
+            categoryLabel: 'Олимп и титаны',
+            sphere: 'Античный Олимп и море',
+            symbol: 'Морская жемчужина и алые розы',
+            emblem: 'aphrodite',
+            image: 'aphrodite.jpg',
+            imageAlt: 'Живописный образ Афродиты у морской пены и алых роз с сияющей жемчужиной в руках',
+            shortDescription:
+              'Единственная из олимпийцев, кто знает цену не только торжеству любви, но и горькой утрате. В мире строгих небесных законов она остаётся тихой покровительницей искренних душ и хранительницей заветной жемчужины.',
+            fullAnalysis:
+              'Афродита в романе лишена праздного легкомыслия: это глубокая, сострадающая богиня, способная смягчить суровость олимпийского уклада. С ней связаны образы морской пены, алых роз и чистого сияния жемчужины, оберегающей сердце от тьмы и равнодушия.',
+            traits: [
+              'Мудрость чувства: богиня, познавшая скорбь и ценность преданности',
+              'Милосердие: сила, противостоящая бездушной строгости небесных указов',
+              'Символика: жемчужина как знак неугасимой внутренней чистоты',
+            ],
+            motif: '«В память любви моей есть цветы...»',
+            motifSource: 'Из речи богини у моря',
+          },
+          {
+            id: 'prometheus',
+            index: '07',
+            name: 'Прометей',
+            alternateNames: 'Титан · Сын Фемиды',
+            role: 'Символ непокорности, знания и духовной стойкости',
+            category: 'olympus',
+            categoryLabel: 'Олимп и титаны',
+            sphere: 'Морская скала',
+            symbol: 'Цепи и негасимый огонь',
+            emblem: 'prometheus',
+            image: 'prometheus.jpg',
+            imageAlt: 'Классическая картина Прометея, прикованного к морской скале и хранящего огонь',
+            shortDescription:
+              'Древний титан, подаривший людям огонь, разум и письмо вопреки запрету Олимпа. Его образ в романе — воплощение мужества, готовности нести тяжёлую ношу за собственные убеждения и оставаться верным себе «вопреки всему».',
+            fullAnalysis:
+              'Прометей выступает духовным ориентиром для рассказчика: не случайно уже во вступлении романа звучит сравнение с полётом Прометея. Прикованный к скале среди морских волн, он олицетворяет внутреннюю свободу, которую не способны сломить ни цепи, ни время.',
+            traits: [
+              'Бунт во имя света: даритель огня и мысли человечеству',
+              'Духовное родство: нравственный двойник гордой и непокорной стороны Теона',
+              'Стойкость: символ верности выбранному пути даже перед лицом страдания',
+            ],
+            motif: 'Негасимый уголь огня на фоне угрюмой морской скалы',
+            motifSource: 'Образ титана в романе',
+          },
+          {
+            id: 'hera',
+            index: '08',
+            name: 'Гера',
+            alternateNames: 'Царица Олимпа · Супруга Зевса',
+            role: 'Владычица золотой диадемы',
+            category: 'olympus',
+            categoryLabel: 'Олимп и титаны',
+            sphere: 'Античный Олимп',
+            symbol: 'Золотая диадема с агатом',
+            emblem: 'hera',
+            image: 'hera.jpg',
+            imageAlt: 'Величавый портрет Геры в золотой диадеме с агатом',
+            shortDescription:
+              'Величавая и противоречивая царица Олимпа, соединяющая в себе гордую непреклонность грозового неба и неожиданную способность к материнскому состраданию. С её золотым венцом связана одна из самых поэтичных нитей, ведущих к имени главной героини.',
+            fullAnalysis:
+              'В образе Геры раскрывается сложность олимпийского мира: будучи хранительницей царского достоинства и верховной власти, она порой проявляет живое человеческое тепло. Драгоценный агат из её диадемы становится художественным мостом между мифом и современностью.',
+            traits: [
+              'Царственное величие: верховная покровительница олимпийского престола',
+              'Двойственность натуры: ревнивая строгость и скрытое милосердие',
+              'Связь с героиней: мотив камня-агата в венце богини',
+            ],
+            motif: 'Сияние агата в золотой диадеме над облаками Олимпа',
+            motifSource: 'Мотив олимпийской главы',
+          },
+          {
+            id: 'selena',
+            index: '09',
+            name: 'Селена и Нюкта',
+            alternateNames: 'Луна и Ночь · Названая сестра',
+            role: 'Небесные хранительницы тайн и ночной тишины',
+            category: 'olympus',
+            categoryLabel: 'Олимп и титаны',
+            sphere: 'Ночное небо и сны',
+            symbol: 'Серебряный полумесяц и звёзды',
+            emblem: 'selena',
+            image: 'selena.jpg',
+            imageAlt: 'Поэтический образ Селены и Нюкты на фоне ночного звёздного неба и полумесяца',
+            shortDescription:
+              'Богиня Луны Селена — «названая сестра» Агаты и тихая свидетельница её ночных раздумий — и древняя Нюкта-Ночь, хранительница сокровенных тайн рождения мира. Вместе они создают пространство покоя, доверия и философских вопросов о душе.',
+            fullAnalysis:
+              'Если дневной мир романа полон суеты и жёстких границ, то под серебряным светом Селены и покровом Нюкты герои получают право на тишину и искренность. Образы Луны и Ночи привносят в книгу созерцательную космогонию и ощущение безграничной глубины неба.',
+            traits: [
+              'Селена: мягкий ночной свет, сочувствующий одинокому сердцу',
+              'Нюкта: древняя мудрость и первозданный покой звёздной ночи',
+              'Атмосфера: сновидения, серебряная тишина и вопросы о смысле бытия',
+            ],
+            motif: '«Тайны ж все лишь у названой сестры хранятся...»',
+            motifSource: 'Ночная линия романа',
+          },
+          {
+            id: 'osiris',
+            index: '10',
+            name: 'Озирис, Исида и Хатхор',
+            alternateNames: 'Владыки Дуата и Зала Истин',
+            role: 'Египетские боги правды, верности и милосердия',
+            category: 'pantheons',
+            categoryLabel: 'Египет, Япония и Сипил',
+            sphere: 'Древний Египет, Нил',
+            symbol: 'Весы Истины и лунная ладья',
+            emblem: 'osiris',
+            image: 'osiris.jpg',
+            imageAlt: 'Египетский Зал Истин с Озирисом, Исидой и золотыми весами Маат',
+            shortDescription:
+              'Пантеон древнеегипетских божеств, связанных с темой совести, памяти и верности, способной преодолеть любые преграды. Строгость Озириса здесь уравновешивается самоотверженной любовью Исиды и мягким заступничеством Хатхор.',
+            fullAnalysis:
+              'Египетский пласт привносит в роман идею духовного взвешивания каждого поступка. В образах Зала Истин, весов Маат и древних берегов Нила звучит мысль о том, что подлинная ценность души измеряется не внешним блеском, а чистотой сердца.',
+            traits: [
+              'Озирис: суровый и справедливый владыка весов Истины',
+              'Исида: древний архетип безусловной верности и стойкости',
+              'Хатхор: тёплая покровительница любви и радости сердца',
+            ],
+            motif: 'Золотые весы в Зале Истин и тихое течение Нила',
+            motifSource: 'Египетская мифологическая традиция',
+          },
+          {
+            id: 'amaterasu',
+            index: '11',
+            name: 'Аматэрасу и Сусаноо',
+            alternateNames: 'Солнце и Буря · Японские ками',
+            role: 'Столкновение небесного уклада и дикого ветра',
+            category: 'pantheons',
+            categoryLabel: 'Египет, Япония и Сипил',
+            sphere: 'Япония, сосновый лес',
+            symbol: 'Солнечный диск и камелия на ветру',
+            emblem: 'amaterasu',
+            image: 'amaterasu.jpg',
+            imageAlt: 'Японская живописная композиция с лучами солнца Аматэрасу, ветром Сусаноо и алой камелией',
+            shortDescription:
+              'Верховная богиня солнца Аматэрасу и порывистый ками бурь Сусаноо. Их древнее противостояние отражает в романе тонкую грань между безмятежным сиянием небесного уклада и неукротимой стихией ветра среди хвойных лесов и цветов камелии.',
+            fullAnalysis:
+              'Обращение к японской мифологии окрашивает страницы романа в созерцательные полутона туши и золота: здесь особенно остро ощущается хрупкость красоты, быстротечность времени и вечное притяжение между бурной свободой и тишиной природы.',
+            traits: [
+              'Аматэрасу: безупречный солнечный порядок и строгость небесной гармонии',
+              'Сусаноо: бунт стихии, штормовой порыв и неукротимая свобода ветров',
+              'Эстетика мира: туманные сосны, утренняя роса и алая камелия',
+            ],
+            motif: 'Солнечные лучи сквозь штормовые тучи над цветущей камелией',
+            motifSource: 'Японская образная палитра',
+          },
+          {
+            id: 'tantalus',
+            index: '12',
+            name: 'Тантал',
+            alternateNames: 'Царь Сипила',
+            role: 'Образ гордыни и ослепления властью',
+            category: 'pantheons',
+            categoryLabel: 'Египет, Япония и Сипил',
+            sphere: 'Лидия, гора Сипил',
+            symbol: 'Золотой чертог и камень страха',
+            emblem: 'tantalus',
+            image: 'tantalus.jpg',
+            imageAlt: 'Классическая картина царя Тантала в золотых чертогах Сипила над тёмной водой',
+            shortDescription:
+              'Легендарный богатый царь Сипила, чья история стала в мифологии синонимом гордыни и неутолимой жажды. В романе его пышный двор предстаёт мрачным образом золочёной неволи, где внешнее могущество оборачивается внутренней пустотой.',
+            fullAnalysis:
+              'Фигура Тантала напоминает о том, как близко соседствуют земное величие и духовная слепота. Его чертоги противопоставлены подлинной свободе человеческого сердца, которое способно оставаться живым даже в стенах чужой власти.',
+            traits: [
+              'Власть и блеск: несметные богатства и бесчисленный двор Сипила',
+              'Роковая черта: высокомерие и уверенность в собственной безнаказанности',
+              'Символический смысл: предупреждение о цене гордыни и жажды господства',
+            ],
+            motif: 'Золотой кубок и безмолвная тень утёса над тёмной водой',
+            motifSource: 'Мифологический образ Сипила',
+          },
+        ];
+
+        const WORLDS = [
+          {
+            number: 'I',
+            title: 'Античный Олимп',
+            subtitle: 'Греческая мифология',
+            keyFigures: 'Зевс, Гера, Афродита, Прометей, Селена и Нюкта',
+            locations: 'Скалистые вершины, Коготь-камень, морское побережье',
+            atmosphere:
+              'Мир первозданной величественности, где споры бессмертных богов и судьба прикованного титана задают главные законы бытия: борьбу долга и живого чувства.',
+          },
+          {
+            number: 'II',
+            title: 'Древний Египет',
+            subtitle: 'Берега Нила и Зал Истин',
+            keyFigures: 'Озирис, Исида, Хатхор, Тот',
+            locations: 'Священная река, каменные храмы и звездный свод пустыни',
+            atmosphere:
+              'Торжественная тишина вечности, в которой душа проходит проверку на искренность, а верность и сострадание оказываются выше земного расчёта.',
+          },
+          {
+            number: 'III',
+            title: 'Страна утреннего солнца',
+            subtitle: 'Японская мифология',
+            keyFigures: 'Аматэрасу, Сусаноо, лесные ками',
+            locations: 'Туманные сосновые рощи, горные ветра, цветущие камелии',
+            atmosphere:
+              'Пространство тонкой меланхолии и мимолетной красоты, где солнечный порядок сталкивается с вольным дыханием бури.',
+          },
+          {
+            number: 'IV',
+            title: 'Чертоги Сипила',
+            subtitle: 'Лидийские предания',
+            keyFigures: 'Царь Тантал и его окружение',
+            locations: 'Роскошные залы дворца и тихое лесное озеро под луной',
+            atmosphere:
+              'Контраст между золотой неволей горделивого владыки и чистым стремлением к свободе под открытым небом.',
+          },
+          {
+            number: 'V',
+            title: 'Современный город',
+            subtitle: 'Реальность и пограничье снов',
+            keyFigures: 'Агата, Теон (Тузик), подруги и «Прежний»',
+            locations: 'Зимние улицы, учебные будни, ночное окно под лунным светом',
+            atmosphere:
+              'Знакомая повседневность, сквозь которую проступают отголоски древних мифов, сны и поиск собственной правды среди чужих голосов.',
+          },
+        ];
+
+        const SYMBOLS = [
+          {
+            index: '01',
+            title: 'Жемчужина Афродиты',
+            subtitle: 'Оберег сердца и мера чистоты',
+            meaning:
+              'Светлый талисман, связанный с морской стихией и покровительством богини любви. Он символизирует внутреннюю чистоту и силу чувства, которое не тускнеет под натиском обстоятельств.',
+          },
+          {
+            index: '02',
+            title: 'Коготь-камень',
+            subtitle: 'Память гор и знак хранителя',
+            meaning:
+              'Тёмный каменный оберег, соединяющий дикую природу скал с тихим присутствием защитника. Он служит мостом между дневной явью и миром ночных видений.',
+          },
+          {
+            index: '03',
+            title: 'Кобза и вольная песня',
+            subtitle: 'Музыкальный голос свободы',
+            meaning:
+              'Лирический мотив народной струнной песни, к которой автор обращается в послесловии: стремление души к воле и искреннему слову, звучащему поверх любых запретов.',
+          },
+        ];
+
+        let activeCategory = 'all';
+        let searchQuery = '';
+        let activeCharacterId = null;
+
+        const filterTabsEl = document.getElementById('filterTabs');
+        const cardsGridEl = document.getElementById('cardsGrid');
+        const emptyStateEl = document.getElementById('emptyState');
+        const resultsCountEl = document.getElementById('resultsCount');
+        const searchInputEl = document.getElementById('searchInput');
+        const clearSearchBtnEl = document.getElementById('clearSearchBtn');
+        const resetFiltersBtnEl = document.getElementById('resetFiltersBtn');
+        const headerAllBtnEl = document.getElementById('headerAllBtn');
+        const worldsListEl = document.getElementById('worldsList');
+        const symbolsGridEl = document.getElementById('symbolsGrid');
+        const progressBarEl = document.getElementById('readingProgressBar');
+
+        const modalEl = document.getElementById('characterModal');
+        const modalMetaEl = document.getElementById('modalMeta');
+        const modalImgEl = document.getElementById('modalImg');
+        const modalFallbackEl = document.getElementById('modalFallback');
+        const modalPlateCaptionEl = document.getElementById('modalPlateCaption');
+        const modalTitleEl = document.getElementById('modalTitle');
+        const modalAltEl = document.getElementById('modalAlt');
+        const modalRoleEl = document.getElementById('modalRole');
+        const modalEmblemEl = document.getElementById('modalEmblem');
+        const modalShortDescEl = document.getElementById('modalShortDesc');
+        const modalFullAnalysisEl = document.getElementById('modalFullAnalysis');
+        const modalMotifEl = document.getElementById('modalMotif');
+        const modalMotifSourceEl = document.getElementById('modalMotifSource');
+        const modalSymbolEl = document.getElementById('modalSymbol');
+        const modalTraitsEl = document.getElementById('modalTraits');
+        const modalCloseBtnEl = document.getElementById('modalCloseBtn');
+        const modalPrevBtnEl = document.getElementById('modalPrevBtn');
+        const modalNextBtnEl = document.getElementById('modalNextBtn');
+
+        function getFilteredCharacters() {
+          const q = searchQuery.trim().toLowerCase();
+          return CHARACTERS.filter((char) => {
+            const matchesCat = activeCategory === 'all' || char.category === activeCategory;
+            if (!matchesCat) return false;
+            if (!q) return true;
+            return (
+              char.name.toLowerCase().includes(q) ||
+              char.alternateNames.toLowerCase().includes(q) ||
+              char.role.toLowerCase().includes(q) ||
+              char.shortDescription.toLowerCase().includes(q) ||
+              char.symbol.toLowerCase().includes(q)
+            );
+          });
+        }
+
+        function renderTabs() {
+          filterTabsEl.innerHTML = '';
+          CATEGORIES.forEach((cat) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'tab-btn';
+            btn.setAttribute('role', 'tab');
+            btn.setAttribute('aria-selected', String(activeCategory === cat.id));
+            btn.textContent = cat.label;
+            btn.addEventListener('click', () => {
+              activeCategory = cat.id;
+              renderTabs();
+              renderCards();
+            });
+            filterTabsEl.appendChild(btn);
+          });
+        }
+
+        function renderCards() {
+          const list = getFilteredCharacters();
+          resultsCountEl.textContent = 'Показано ' + list.length + ' из ' + CHARACTERS.length;
+
+          if (list.length === 0) {
+            cardsGridEl.style.display = 'none';
+            emptyStateEl.style.display = 'block';
+            cardsGridEl.innerHTML = '';
+            return;
+          }
+
+          emptyStateEl.style.display = 'none';
+          cardsGridEl.style.display = 'grid';
+          cardsGridEl.innerHTML = '';
+
+          list.forEach((char) => {
+            const article = document.createElement('article');
+            article.className = 'char-card group-hover-zoom';
+
+            const imgBtn = document.createElement('button');
+            imgBtn.type = 'button';
+            imgBtn.className = 'card-img-trigger';
+            imgBtn.setAttribute('aria-label', 'Открыть портрет и описание: ' + char.name);
+            imgBtn.addEventListener('click', () => openModal(char.id));
+
+            const portraitBox = document.createElement('div');
+            portraitBox.className = 'portrait-box';
+
+            const img = document.createElement('img');
+            img.src = char.image;
+            img.alt = char.imageAlt;
+            img.loading = 'lazy';
+            img.referrerPolicy = 'no-referrer';
+
+            const fallback = document.createElement('div');
+            fallback.className = 'portrait-fallback';
+            fallback.innerHTML =
+              '<div style="width:56px;height:56px">' +
+              EMBLEMS[char.emblem] +
+              '</div><span>' +
+              char.name +
+              '</span>';
+
+            img.addEventListener('error', () => {
+              img.style.display = 'none';
+              fallback.style.display = 'flex';
+            });
+
+            const hairline = document.createElement('div');
+            hairline.className = 'portrait-inner-hairline';
+            hairline.setAttribute('aria-hidden', 'true');
+
+            const plateOverlay = document.createElement('div');
+            plateOverlay.className = 'portrait-plate-overlay';
+            plateOverlay.setAttribute('aria-hidden', 'true');
+            plateOverlay.innerHTML =
+              '<span class="portrait-plate-label tabular-nums">Табл. ' + char.index + '</span>';
+
+            portraitBox.appendChild(img);
+            portraitBox.appendChild(fallback);
+            portraitBox.appendChild(hairline);
+            portraitBox.appendChild(plateOverlay);
+            imgBtn.appendChild(portraitBox);
+
+            const body = document.createElement('div');
+            body.className = 'card-body';
+
+            const metaRow = document.createElement('div');
+            metaRow.className = 'card-meta-row';
+            metaRow.innerHTML =
+              '<div class="card-meta-text tabular-nums"><span>' +
+              char.index +
+              '</span><span aria-hidden="true">·</span><span>' +
+              char.categoryLabel +
+              '</span></div><div class="card-emblem" title="' +
+              char.symbol +
+              '">' +
+              EMBLEMS[char.emblem] +
+              '</div>';
+
+            const title = document.createElement('h3');
+            title.className = 'card-title';
+            title.textContent = char.name;
+
+            const alt = document.createElement('p');
+            alt.className = 'card-alt';
+            alt.textContent = char.alternateNames;
+
+            const role = document.createElement('p');
+            role.className = 'card-role';
+            role.textContent = char.role;
+
+            const desc = document.createElement('p');
+            desc.className = 'card-desc';
+            desc.textContent = char.shortDescription;
+
+            body.appendChild(metaRow);
+            body.appendChild(title);
+            body.appendChild(alt);
+            body.appendChild(role);
+            body.appendChild(desc);
+
+            const topWrap = document.createElement('div');
+            topWrap.appendChild(imgBtn);
+            topWrap.appendChild(body);
+
+            const footer = document.createElement('div');
+            footer.className = 'card-footer';
+
+            const symSpan = document.createElement('span');
+            symSpan.className = 'card-symbol';
+            symSpan.title = char.symbol;
+            symSpan.textContent = char.symbol;
+
+            const moreBtn = document.createElement('button');
+            moreBtn.type = 'button';
+            moreBtn.className = 'card-more-btn';
+            moreBtn.innerHTML =
+              'Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>';
+            moreBtn.addEventListener('click', () => openModal(char.id));
+
+            footer.appendChild(symSpan);
+            footer.appendChild(moreBtn);
+
+            article.appendChild(topWrap);
+            article.appendChild(footer);
+            cardsGridEl.appendChild(article);
+          });
+        }
+
+        function renderWorlds() {
+          worldsListEl.innerHTML = '';
+          WORLDS.forEach((w) => {
+            const row = document.createElement('div');
+            row.className = 'world-row';
+            row.innerHTML =
+              '<div class="world-head"><span class="world-roman">' +
+              w.number +
+              '</span><div><h3 class="world-title">' +
+              w.title +
+              '</h3><p class="world-subtitle">' +
+              w.subtitle +
+              '</p></div></div>' +
+              '<div class="world-motif"><div><span class="label">Герои и божества: </span><strong>' +
+              w.keyFigures +
+              '</strong></div><div style="margin-top:6px"><span class="label">Образы среды: </span>' +
+              w.locations +
+              '</div></div>' +
+              '<p class="world-atmosphere">' +
+              w.atmosphere +
+              '</p>';
+            worldsListEl.appendChild(row);
+          });
+        }
+
+        function renderSymbols() {
+          symbolsGridEl.innerHTML = '';
+          SYMBOLS.forEach((sym) => {
+            const card = document.createElement('div');
+            card.className = 'symbol-card';
+            card.innerHTML =
+              '<svg class="corner-filigree corner-tr" style="opacity:0.55" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M2 22V6C2 3.8 3.8 2 6 2H22" stroke="currentColor" stroke-width="1.15" opacity="0.7" /><circle cx="6" cy="6" r="1.3" fill="currentColor" opacity="0.7" /></svg>' +
+              '<span class="symbol-index tabular-nums">' +
+              sym.index +
+              '</span><h3 class="symbol-title">' +
+              sym.title +
+              '</h3><p class="symbol-sub">' +
+              sym.subtitle +
+              '</p><p class="symbol-text">' +
+              sym.meaning +
+              '</p>';
+            symbolsGridEl.appendChild(card);
+          });
+        }
+
+        function openModal(id) {
+          const char = CHARACTERS.find((c) => c.id === id);
+          if (!char) return;
+          activeCharacterId = id;
+
+          modalMetaEl.innerHTML =
+            '<span class="tabular-nums">Табл. ' +
+            char.index +
+            '</span><span aria-hidden="true">·</span><span>' +
+            char.categoryLabel +
+            '</span><span aria-hidden="true">·</span><span>' +
+            char.sphere +
+            '</span>';
+
+          modalImgEl.style.display = 'block';
+          modalFallbackEl.style.display = 'none';
+          modalImgEl.src = char.image;
+          modalImgEl.alt = char.imageAlt;
+          modalFallbackEl.innerHTML =
+            '<div style="width:64px;height:64px">' +
+            EMBLEMS[char.emblem] +
+            '</div><span>' +
+            char.name +
+            '</span>';
+          modalImgEl.onerror = function () {
+            modalImgEl.style.display = 'none';
+            modalFallbackEl.style.display = 'flex';
+          };
+
+          modalPlateCaptionEl.textContent =
+            'Табл. ' + char.index + ' — ' + char.name + ' (' + char.alternateNames + ')';
+          modalTitleEl.textContent = char.name;
+          modalAltEl.textContent = char.alternateNames;
+          modalRoleEl.textContent = char.role;
+          modalEmblemEl.innerHTML = '<div style="width:32px;height:32px">' + EMBLEMS[char.emblem] + '</div>';
+          modalShortDescEl.textContent = char.shortDescription;
+          modalFullAnalysisEl.textContent = char.fullAnalysis;
+          modalMotifEl.textContent = char.motif;
+          modalMotifSourceEl.textContent = char.motifSource;
+          modalSymbolEl.textContent = char.symbol;
+
+          modalTraitsEl.innerHTML = '';
+          char.traits.forEach((trait, idx) => {
+            const li = document.createElement('li');
+            li.innerHTML =
+              '<span class="num tabular-nums">0' +
+              (idx + 1) +
+              '.</span><span>' +
+              trait +
+              '</span>';
+            modalTraitsEl.appendChild(li);
+          });
+
+          modalEl.classList.add('open');
+          document.body.style.overflow = 'hidden';
+          modalCloseBtnEl.focus();
+        }
+
+        function closeModal() {
+          activeCharacterId = null;
+          modalEl.classList.remove('open');
+          document.body.style.overflow = '';
+        }
+
+        function navigateModal(direction) {
+          if (!activeCharacterId) return;
+          const pool = getFilteredCharacters();
+          const list = pool.length > 0 ? pool : CHARACTERS;
+          const idx = list.findIndex((c) => c.id === activeCharacterId);
+          const safeIdx = idx === -1 ? 0 : idx;
+          const nextIdx =
+            direction === 'next' ? (safeIdx + 1) % list.length : (safeIdx - 1 + list.length) % list.length;
+          openModal(list[nextIdx].id);
+        }
+
+        searchInputEl.addEventListener('input', (e) => {
+          searchQuery = e.target.value;
+          clearSearchBtnEl.classList.toggle('visible', searchQuery.length > 0);
+          renderCards();
+        });
+
+        clearSearchBtnEl.addEventListener('click', () => {
+          searchQuery = '';
+          searchInputEl.value = '';
+          clearSearchBtnEl.classList.remove('visible');
+          renderCards();
+          searchInputEl.focus();
+        });
+
+        function resetAllFilters() {
+          activeCategory = 'all';
+          searchQuery = '';
+          searchInputEl.value = '';
+          clearSearchBtnEl.classList.remove('visible');
+          renderTabs();
+          renderCards();
+        }
+
+        resetFiltersBtnEl.addEventListener('click', resetAllFilters);
+
+        headerAllBtnEl.addEventListener('click', () => {
+          resetAllFilters();
+          const galleryEl = document.getElementById('gallery');
+          if (galleryEl) galleryEl.scrollIntoView({ behavior: 'smooth' });
+        });
+
+        document.querySelectorAll('[data-open-id]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.getAttribute('data-open-id');
+            if (id) openModal(id);
+          });
+        });
+
+        modalCloseBtnEl.addEventListener('click', closeModal);
+        modalPrevBtnEl.addEventListener('click', () => navigateModal('prev'));
+        modalNextBtnEl.addEventListener('click', () => navigateModal('next'));
+        modalEl.addEventListener('click', (e) => {
+          if (e.target === modalEl) closeModal();
+        });
+
+        window.addEventListener('keydown', (e) => {
+          if (!activeCharacterId) return;
+          if (e.key === 'Escape') closeModal();
+          if (e.key === 'ArrowLeft') navigateModal('prev');
+          if (e.key === 'ArrowRight') navigateModal('next');
+        });
+
+        window.addEventListener(
+          'scroll',
+          () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const pct = docHeight <= 0 ? 0 : Math.min(100, Math.max(0, (scrollTop / docHeight) * 100));
+            progressBarEl.style.width = pct + '%';
+          },
+          { passive: true }
+        );
+
+        renderTabs();
+        renderCards();
+        renderWorlds();
+        renderSymbols();
+      })();
+    </script>
+  </body>
+</html>

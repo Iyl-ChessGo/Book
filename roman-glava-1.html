@@ -1463,6 +1463,93 @@
     </script>
     <script>
         document.addEventListener("DOMContentLoaded", function () {
+            var slovarPodpiski = {
+                "newsletter": "Рассылка",
+                "signup for news and special offers!": "Подпишитесь на новости и новые публикации!",
+                "sign up for news and special offers!": "Подпишитесь на новости и новые публикации!",
+                "email": "Электронная почта",
+                "subscribe": "Подписаться",
+                "loading...": "Загрузка...",
+                "thank you!": "Спасибо!",
+                "you have successfully joined our subscriber list.": "Вы успешно подписались на обновления.",
+                "something went wrong, please try again": "Что-то пошло не так, попробуйте ещё раз.",
+                "something went wrong, please try again.": "Что-то пошло не так, попробуйте ещё раз.",
+                "please enter a valid email address.": "Пожалуйста, введите корректный адрес электронной почты.",
+                "this field is required.": "Это поле обязательно для заполнения.",
+                "please complete the captcha.": "Пожалуйста, подтвердите, что вы не робот.",
+                "first name": "Имя",
+                "last name": "Фамилия",
+                "name": "Имя",
+                "privacy policy": "Политика конфиденциальности",
+                "unsubscribe anytime.": "Отписаться можно в любой момент."
+            };
+
+            var perevodIdet = false;
+
+            function perevestiStroku(stroka) {
+                if (!stroka) return null;
+                var obrezannaya = stroka.trim();
+                if (!obrezannaya) return null;
+                var klyuch = obrezannaya.toLowerCase();
+                if (!Object.prototype.hasOwnProperty.call(slovarPodpiski, klyuch)) return null;
+                return stroka.replace(obrezannaya, slovarPodpiski[klyuch]);
+            }
+
+            function perevestiFormu(koren) {
+                if (!koren || perevodIdet) return;
+                perevodIdet = true;
+                try {
+                    var polya = koren.querySelectorAll("input, textarea, select, button");
+                    for (var i = 0; i < polya.length; i++) {
+                        var el = polya[i];
+                        var ph = el.getAttribute("placeholder");
+                        var novyiPh = perevestiStroku(ph);
+                        if (novyiPh && novyiPh !== ph) el.setAttribute("placeholder", novyiPh);
+
+                        var al = el.getAttribute("aria-label");
+                        var novyiAl = perevestiStroku(al);
+                        if (novyiAl && novyiAl !== al) el.setAttribute("aria-label", novyiAl);
+
+                        if (el.tagName === "INPUT" && (el.type === "submit" || el.type === "button")) {
+                            var novyiVal = perevestiStroku(el.value);
+                            if (novyiVal && novyiVal !== el.value) el.value = novyiVal;
+                        }
+                    }
+
+                    var obhodchik = document.createTreeWalker(koren, NodeFilter.SHOW_TEXT, null, false);
+                    var uzel;
+                    while ((uzel = obhodchik.nextNode())) {
+                        var roditel = uzel.parentNode;
+                        if (roditel && (roditel.nodeName === "SCRIPT" || roditel.nodeName === "STYLE")) continue;
+                        var novyiTekst = perevestiStroku(uzel.nodeValue);
+                        if (novyiTekst && novyiTekst !== uzel.nodeValue) {
+                            uzel.nodeValue = novyiTekst;
+                        }
+                    }
+                } finally {
+                    perevodIdet = false;
+                }
+            }
+
+            var konteynery = document.querySelectorAll(".ml-embedded");
+            for (var k = 0; k < konteynery.length; k++) {
+                (function (konteyner) {
+                    perevestiFormu(konteyner);
+                    if ("MutationObserver" in window) {
+                        var nablyudatel = new MutationObserver(function () {
+                            perevestiFormu(konteyner);
+                        });
+                        nablyudatel.observe(konteyner, {
+                            childList: true,
+                            subtree: true,
+                            characterData: true,
+                            attributes: true,
+                            attributeFilter: ["placeholder", "aria-label"]
+                        });
+                    }
+                })(konteynery[k]);
+            }
+
             var knopkiPodpiski = document.querySelectorAll("[data-podpiska-btn], .podpiskaAsideBtn");
             for (var i = 0; i < knopkiPodpiski.length; i++) {
                 knopkiPodpiski[i].addEventListener("click", function (sobytie) {
